@@ -1,0 +1,1579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Natalia Parra — Florida real estate, in English, Spanish and Hebrew.">
+<link rel="icon" href="data:,">
+<title>Natalia Parra — Florida Real Estate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#101110; --ink2:#1a1c1a; --ivory:#f7f4ee; --paper:#fbf9f5;
+  --gold:#b08d57; --gold2:#c9a86a; --muted:#6f6a61; --line:rgba(16,17,16,.14);
+  --line-l:rgba(247,244,238,.22);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.68rem;font-weight:500;color:var(--gold)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.02;margin:0}
+h2{font-size:clamp(2.6rem,6vw,4.6rem)}
+h2 em{font-style:italic;color:var(--gold)}
+.lead{font-size:clamp(1.02rem,1.6vw,1.18rem);color:#3d3a34;max-width:56ch}
+section{padding:clamp(72px,10vw,140px) 0}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,color .35s,box-shadow .35s;color:#fff}
+header.scrolled{background:rgba(251,249,245,.94);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;gap:28px;min-height:76px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;margin-right:auto}
+.monogram{width:44px;height:44px;border:1px solid currentColor;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:1.05rem;letter-spacing:.08em;flex:none}
+.brand b{display:block;font-weight:500;letter-spacing:.22em;text-transform:uppercase;font-size:.86rem;line-height:1.2}
+.brand>span:last-child{display:block;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;opacity:.75}
+.navlinks{display:flex;gap:30px}
+.navlinks a{text-decoration:none;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;padding:12px 0}
+.navlinks a:hover{color:var(--gold2)}
+.lang{display:flex;border:1px solid currentColor}
+.lang button{appearance:none;border:0;background:transparent;color:inherit;font:inherit;font-size:.72rem;letter-spacing:.12em;padding:10px 12px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 30px;text-decoration:none;letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:500;border:1px solid var(--gold);transition:.25s;cursor:pointer;font-family:inherit}
+.btn.gold{background:var(--gold);color:#fff}.btn.gold:hover{background:#96754a}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--ivory)}.btn.dark:hover{background:var(--gold);border-color:var(--gold)}
+.btn.line{background:transparent;color:var(--ink)}.btn.line:hover{background:var(--ink);color:var(--ivory)}
+.nav .btn{min-height:44px;padding:10px 20px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:0;overflow:hidden;background:var(--ink)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slowzoom 18s ease-out both}
+@keyframes slowzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,10,.42),rgba(10,11,10,0) 34%,rgba(10,11,10,.18) 55%,rgba(10,11,10,.78))}
+.hero-inner{position:relative;z-index:2;width:100%;padding-top:150px;padding-bottom:clamp(44px,7vw,84px)}
+.hero .eyebrow{color:var(--gold2)}
+.hero h1{font-size:clamp(3.4rem,10.5vw,8.6rem);max-width:11ch;margin:18px 0 8px}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p{max-width:52ch;font-size:clamp(1rem,1.8vw,1.22rem);color:rgba(255,255,255,.88)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:14px 44px;margin-top:52px;padding-top:22px;border-top:1px solid var(--line-l);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase}
+.hero-meta b{color:var(--gold2);font-weight:500}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--ivory);overflow:hidden;padding:20px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 36s linear infinite}
+.marquee span{font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-style:italic;padding:0 26px;white-space:nowrap}
+.marquee i{color:var(--gold2);font-style:normal;align-self:center}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,96px);align-items:center}
+.about-img{position:relative}
+.about-img img{width:100%;height:clamp(440px,58vw,680px);object-fit:cover}
+.about-img::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}
+.sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2.2rem;color:var(--gold);margin-top:26px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.pillar{padding:22px 18px 4px 0}
+.pillar+.pillar{border-left:1px solid var(--line);padding-left:18px}
+.pillar b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:500}
+.pillar span{font-size:.86rem;color:var(--muted)}
+
+/* services */
+.services{background:var(--ink);color:var(--ivory)}
+.services .lead{color:rgba(247,244,238,.72)}
+.svc{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(34px,5vw,56px) 0;border-top:1px solid var(--line-l)}
+.svc:last-child{border-bottom:1px solid var(--line-l)}
+.svc .num{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2rem;color:var(--gold2)}
+.svc h3{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:12px}
+.svc p{color:rgba(247,244,238,.72);max-width:44ch;margin:0 0 18px}
+.svc img{width:100%;height:300px;object-fit:cover}
+.svc a{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);text-decoration:none;padding:10px 0;display:inline-block}
+.svc a:hover{color:#fff}
+
+
+/* featured + leased */
+.featured{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:center}
+.featured img{width:100%;height:clamp(420px,52vw,620px);object-fit:cover}
+.specs{display:flex;flex-wrap:wrap;gap:12px 34px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:26px 0}
+.specs div b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:500;line-height:1.1}
+.specs div span{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.feats{list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;color:#3d3a34}
+.feats li::before{content:"— ";color:var(--gold)}
+.price{font-family:"Cormorant Garamond",serif;font-size:2.2rem;color:var(--gold)}
+/* penthouse gallery */
+.feat-main{margin:0;position:relative;cursor:zoom-in}
+.feat-main figcaption,.g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 22px 16px;color:#fff;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;background:linear-gradient(180deg,transparent,rgba(10,11,10,.68));pointer-events:none}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:238px;gap:14px;margin-top:14px}
+.g-item{margin:0;position:relative;overflow:hidden;cursor:zoom-in;background:var(--ink)}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.g-item:hover img,.feat-main:hover img{transform:scale(1.04)}
+.feat-main{overflow:hidden}
+.feat-main img{transition:transform .8s ease}
+.g-living{grid-column:span 7;grid-row:span 2}
+.g-kitchen{grid-column:span 5}
+.g-dining{grid-column:span 5}
+.g-bedroom,.g-bathroom,.g-sauna{grid-column:span 4;height:348px}
+.gallery-note{margin:16px 0 0;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(10,11,10,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.lightbox.open{display:flex}
+.lightbox figure{margin:0;max-width:min(1100px,100%);text-align:center}
+.lightbox img{max-width:100%;max-height:82svh;width:auto;height:auto;margin:0 auto;object-fit:contain}
+.lightbox figcaption{color:var(--ivory);margin-top:16px;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase}
+.lightbox figcaption b{color:var(--gold2);font-weight:500}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border:1px solid rgba(247,244,238,.4);background:rgba(10,11,10,.5);color:#fff;font-size:1.5rem;cursor:pointer;display:grid;place-items:center}
+.lb-btn:hover{border-color:var(--gold2);color:var(--gold2)}
+.lb-prev{left:16px}.lb-next{right:16px}
+.lb-close{top:16px;right:16px;transform:none;font-size:1.2rem}
+[dir="rtl"] .lb-prev{left:auto;right:16px}
+[dir="rtl"] .lb-next{right:auto;left:16px}
+[dir="rtl"] .lb-close{right:auto;left:16px}
+.leased{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.lease{border:1px solid var(--line);background:#fff;overflow:hidden}
+.lease img{width:100%;height:310px;object-fit:cover}
+.lease-body{padding:26px 28px 30px}
+.lease h3{font-size:1.9rem;margin:0 0 6px}
+.lease p{color:var(--muted);margin:0 0 16px;font-size:.94rem}
+.lease .amt{font-family:"Cormorant Garamond",serif;font-size:1.6rem}
+.lease .amt small{font-family:Jost,sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.chips span{border:1px solid var(--line-l);padding:9px 16px;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(247,244,238,.85)}
+.wa-float{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:55;background:#1faa55;color:#fff;text-decoration:none;min-height:52px;display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;box-shadow:0 16px 36px rgba(0,0,0,.28)}
+.wa-float:hover{background:#178a44}
+[dir="rtl"] .eyebrow{letter-spacing:.06em}
+@media(max-width:600px){html[lang="es"] .hero h1{font-size:3.1rem}.wa-float{padding:0;width:56px;height:56px;min-height:56px;justify-content:center}.wa-float span{display:none}}
+@media(max-width:900px){.hero-inner{padding-bottom:104px}.featured{grid-template-columns:1fr}.leased{grid-template-columns:1fr}.feats{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:210px;gap:10px}
+.g-living{grid-column:span 2;grid-row:span 1}
+.g-kitchen,.g-dining{grid-column:span 2}
+.g-bedroom,.g-bathroom,.g-sauna{grid-column:span 1;height:auto}
+.g-sauna{grid-column:span 2}
+.lease img{height:340px}
+.lb-btn{width:44px;height:44px}.lb-prev{left:8px}.lb-next{right:8px}}
+/* neighborhoods */
+.hoods{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:56px}
+.hood{position:relative;overflow:hidden;min-height:300px;color:#fff;text-decoration:none}
+.hood img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.hood:hover img{transform:scale(1.05)}
+.hood::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,11,10,.72))}
+.hood div{position:absolute;z-index:2;left:26px;right:26px;bottom:22px}
+.hood h3{font-size:2rem}
+.hood p{margin:2px 0 0;font-size:.86rem;color:rgba(255,255,255,.85)}
+.h-a,.h-b,.h-c{grid-column:span 4;min-height:460px}
+
+/* process */
+.process{background:var(--ivory)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;border-top:1px solid var(--line)}
+.step{padding:30px 26px 10px 0}
+.step+.step{border-left:1px solid var(--line);padding-left:26px}
+.step .n{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2.4rem;color:var(--gold)}
+.step h3{font-size:1.6rem;margin:10px 0 8px}
+.step p{color:var(--muted);font-size:.95rem;margin:0}
+
+/* relocation packages */
+.packages{background:#fff;border-top:1px solid var(--line)}
+.pkg-banner{display:flex;align-items:center;justify-content:space-between;gap:26px;border:1px solid var(--gold);background:var(--ivory);padding:28px 32px;margin-top:46px}
+.pkg-banner p{margin:0;font-size:clamp(1rem,1.5vw,1.12rem);max-width:58ch;color:#2c2a26}
+.pkg-banner .btn{flex:none}
+.pkg-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.pkg-card{border:1px solid var(--line);background:var(--paper);padding:38px 34px;display:flex;flex-direction:column}
+.pkg-card.popular{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.pkg-badge{align-self:flex-start;background:var(--gold);color:#fff;font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;padding:8px 14px;font-weight:500;margin-bottom:18px}
+.pkg-card h3{font-size:clamp(1.9rem,3vw,2.4rem);line-height:1.08}
+.pkg-price{font-family:"Cormorant Garamond",serif;font-size:2.1rem;line-height:1.1;color:var(--gold);margin:12px 0 4px}
+.pkg-card.popular .pkg-price{color:var(--gold2)}
+.pkg-list{list-style:none;margin:18px 0 30px;padding:20px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;color:#3d3a34;font-size:.96rem}
+.pkg-card.popular .pkg-list{border-top-color:var(--line-l);color:rgba(247,244,238,.85)}
+.pkg-list li::before{content:"— ";color:var(--gold)}
+.pkg-btn{margin-top:auto;align-self:flex-start}
+.pkg-card.popular .btn{background:var(--gold);border-color:var(--gold);color:#fff}
+.pkg-card.popular .btn:hover{background:#96754a;border-color:#96754a}
+.pkg-how{margin-top:20px;border:1px solid var(--line);background:var(--ivory);padding:36px 34px}
+.pkg-how h3{font-size:1.8rem;margin-bottom:22px}
+.pkg-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.pkg-step .pn{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2rem;color:var(--gold);display:block;line-height:1}
+.pkg-step p{margin:8px 0 0;color:#3d3a34;font-size:.94rem}
+.pkg-note{margin:24px 0 0;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+@media(max-width:900px){.pkg-grid{grid-template-columns:1fr}.pkg-banner{flex-direction:column;align-items:flex-start}.pkg-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pkg-steps{grid-template-columns:1fr}.pkg-card{padding:30px 24px}.pkg-how{padding:28px 22px}.pkg-banner{padding:24px}}
+
+/* languages */
+.langs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}
+.lang-card{border:1px solid var(--line);padding:38px 32px;background:#fff;transition:.25s}
+.lang-card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.lang-card .hello{font-family:"Cormorant Garamond",serif;font-size:2.5rem;line-height:1.1}
+.lang-card h3{font-size:1.15rem;font-family:Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;margin:16px 0 8px;font-weight:500}
+.lang-card p{color:var(--muted);margin:0;font-size:.95rem}
+
+/* faq */
+.faq{max-width:860px;margin:48px auto 0}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;font-family:"Cormorant Garamond",serif;font-size:1.45rem;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.6rem;flex:none}
+details[open] summary::after{content:"–"}
+details p{margin:0 4px 26px;color:var(--muted);max-width:64ch}
+
+/* contact */
+.contact{position:relative;color:#fff;text-align:center;overflow:hidden;background:var(--ink)}
+.contact img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.contact::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,10,.55),rgba(10,11,10,.78))}
+.contact .wrap{position:relative;z-index:2}
+.contact h2{font-size:clamp(3rem,8vw,6.2rem)}
+.contact p{color:rgba(255,255,255,.86);max-width:52ch;margin:20px auto 36px}
+.contact-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.handle{margin-top:30px;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2)}
+footer{background:var(--ink);color:rgba(247,244,238,.62);padding:44px 0 calc(44px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:.82rem}
+.foot{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer a{color:var(--ivory);text-decoration:none;padding:10px 0;display:inline-block}
+.reveal{opacity:1;transform:none}
+.reveal.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--ink);color:var(--ivory);padding:14px 24px;font-size:.8rem;letter-spacing:.14em;z-index:60;transition:transform .35s;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.toast.show{transform:translate(-50%,0)}
+[dir="rtl"] .hero h1,[dir="rtl"] h2{line-height:1.25}
+
+@media(max-width:900px){
+  .navlinks{display:none}
+  .about-grid{grid-template-columns:1fr}
+  .about-img::after{inset:14px -10px -14px 14px}
+  .svc{grid-template-columns:1fr;gap:16px}
+  .svc img{height:240px;order:-1}
+  .h-a,.h-b,.h-c,.h-d,.h-e{grid-column:span 12;min-height:300px}
+  .steps{grid-template-columns:1fr 1fr}
+  .step{padding:26px 18px 18px 0}
+  .step+.step{border-left:0;padding-left:0}
+  .langs{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .pillar+.pillar{border-left:0;border-top:1px solid var(--line);padding-left:0}
+  .brand>span:last-child{display:none}
+  .nav{gap:14px}
+  .nav .btn{display:none}
+}
+/* home search (IDX) */
+.srch-notice{border:1px solid var(--gold);background:var(--ivory);padding:22px 28px;margin-top:40px;font-size:.98rem;color:#2c2a26}
+.srch-live-strip{background:var(--gold);color:#fff;padding:12px 20px;text-align:center;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;line-height:1.6}
+.mls-panel{margin-top:22px;border:1px solid var(--gold);background:var(--ivory);text-align:center;padding:clamp(44px,6vw,72px) clamp(22px,5vw,64px);box-shadow:0 18px 50px rgba(16,17,16,.08)}
+.mls-panel h2{font-size:clamp(2rem,4.6vw,3.4rem)}
+.mls-panel p{color:var(--muted);max-width:56ch;margin:18px auto 34px;font-size:1.02rem;line-height:1.7}
+.mls-panel .btn{min-height:60px;padding:18px 44px;font-size:.8rem}
+.idx-disclaimer{margin:16px 0 0;font-size:.76rem;line-height:1.6;color:var(--muted);max-width:92ch}
+.popular-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}
+.popular-row a{border:1px solid var(--line);background:#fff;padding:12px 20px;text-decoration:none;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;min-height:48px;display:inline-flex;align-items:center}
+.popular-row a:hover{border-color:var(--gold);color:var(--gold)}
+.intent-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.intent{border:1px solid var(--line);background:#fff;padding:32px 28px;display:flex;flex-direction:column}
+.intent h3{font-size:1.05rem;font-family:Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;font-weight:500;margin-bottom:10px}
+.intent p{color:var(--muted);margin:0 0 22px;font-size:.95rem}
+.intent .btn{margin-top:auto;align-self:flex-start}
+.search-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.search-card{border:1px solid var(--line);background:#fff;overflow:hidden}
+.search-card img{width:100%;height:260px;object-fit:cover}
+.search-card-body{padding:26px 28px 30px}
+.search-card h3{font-size:2rem;margin-bottom:16px}
+.search-btns{display:flex;flex-wrap:wrap;gap:12px}
+.search-btns .btn{min-height:46px;padding:10px 22px}
+.srch-note{margin:22px 0 0;font-size:.86rem;color:var(--muted);max-width:80ch}
+.srch-cta{margin-top:56px;background:var(--ink);color:var(--ivory);padding:clamp(36px,5vw,56px);text-align:center}
+.srch-cta h3{font-size:clamp(2rem,4vw,3rem)}
+.srch-cta h3 em{font-style:italic;color:var(--gold2)}
+.srch-cta p{color:rgba(247,244,238,.78);max-width:52ch;margin:14px auto 28px}
+.x-link{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
+@media(max-width:900px){.intent-grid,.search-grid{grid-template-columns:1fr}}
+
+/* featured homes */
+.fh-hero-row{display:flex;align-items:flex-end;justify-content:space-between;gap:26px;flex-wrap:wrap}
+.fh-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.fh-card{border:1px solid var(--line);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.fh-photo{position:relative}
+.fh-photo img{width:100%;height:340px;object-fit:cover}
+.fh-badge{position:absolute;top:16px;left:16px;background:var(--gold);color:#fff;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;padding:8px 14px}
+.fh-body{padding:28px 30px 32px;display:flex;flex-direction:column;flex:1}
+.fh-price{font-family:"Cormorant Garamond",serif;font-size:2.1rem;line-height:1;color:var(--gold);margin:0}
+.fh-card h3{font-size:1.75rem;margin:12px 0 2px;line-height:1.15}
+.fh-city{color:var(--muted);font-size:.92rem;margin:0}
+.fh-specs{display:flex;flex-wrap:wrap;gap:10px 30px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 0 4px}
+.fh-specs div b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:500;line-height:1.1}
+.fh-specs div span{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.fh-mls{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:12px 0 0}
+.fh-desc{color:#3d3a34;margin:10px 0 24px;font-size:.97rem}
+.fh-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+.fh-btns .btn{min-height:48px;padding:12px 20px}
+.fh-note{margin:30px 0 0;font-size:.84rem;line-height:1.65;color:var(--muted);max-width:95ch}
+@media(max-width:900px){.fh-grid{grid-template-columns:1fr}.fh-photo img{height:280px}.fh-hero-row{align-items:flex-start;flex-direction:column}}
+
+/* multi-page system */
+.page{display:none}
+.page.active{display:block;animation:pageIn .45s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.page-hero{padding:150px 0 54px;background:var(--ivory);border-bottom:1px solid var(--line)}
+.page-hero h1{font-size:clamp(2.8rem,7vw,5.2rem);margin:14px 0 10px}
+.page-hero h1 em{font-style:italic;color:var(--gold)}
+.page-hero p{color:var(--muted);max-width:58ch;margin:0}
+.navlinks a.active{color:var(--gold);border-bottom:2px solid var(--gold)}
+header.inner{background:rgba(251,249,245,.96);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(14px)}
+.burger{display:none;width:48px;height:48px;border:1px solid currentColor;background:transparent;color:inherit;font-size:1.3rem;cursor:pointer;place-items:center;flex:none}
+.mobile-menu{display:none;background:var(--paper);border-bottom:1px solid var(--line);padding:10px clamp(20px,5vw,64px) 22px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:13px 4px;text-decoration:none;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;border-top:1px solid var(--line)}
+.mobile-menu a.active{color:var(--gold)}
+.teaser-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.teaser-card{border:1px solid var(--line);background:#fff;padding:34px 30px;text-decoration:none;display:block}
+.teaser-card h3{font-size:1.9rem;margin-bottom:8px}
+.teaser-card p{color:var(--muted);margin:0 0 16px;font-size:.95rem}
+.teaser-card span{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.extras{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.extra{border:1px solid var(--line);background:#fff;padding:30px 28px}
+.extra h3{font-size:1.5rem;margin-bottom:8px}
+.extra p{color:var(--muted);font-size:.93rem;margin:0 0 16px}
+.area-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center;padding:44px 0;border-top:1px solid var(--line)}
+.area-row img{width:100%;height:340px;object-fit:cover}
+.area-row h3{font-size:clamp(2rem,4vw,3rem);margin-bottom:10px}
+.area-row p{color:var(--muted);max-width:46ch}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px;text-align:left}
+.contact-card{border:1px solid rgba(247,244,238,.28);padding:30px 28px}
+.contact-card b{display:block;font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px;font-weight:500}
+.contact-card a{font-family:"Cormorant Garamond",serif;font-size:1.7rem;color:#fff;text-decoration:none;word-break:break-word}
+.contact-card p{color:rgba(255,255,255,.8);margin:4px 0 0;font-size:.92rem}
+@media(max-width:1100px){.navlinks{gap:18px}.navlinks a{font-size:.66rem}}
+@media(max-width:900px){.burger{display:grid}.teaser-cards,.extras{grid-template-columns:1fr}.area-row{grid-template-columns:1fr}.area-row img{height:260px}.contact-grid{grid-template-columns:1fr}.page-hero{padding-top:120px}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero img.bg,.marquee-track{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .page.active{animation:none}
+}
+</style>
+<noscript><style>.page{display:block}</style></noscript>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap nav">
+    <a class="brand" href="#/home" aria-label="Natalia Parra home">
+      <span class="monogram">NP</span>
+      <span><b>Natalia Parra</b><span data-i18n="brandSub">Florida Real Estate</span></span>
+    </a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="#/home" data-route="home" data-i18n="navHome">Home</a>
+      <a href="#/about" data-route="about" data-i18n="navAbout">About</a>
+      <a href="#/services" data-route="services" data-i18n="navServices">Services</a>
+      <a href="#/areas" data-route="areas" data-i18n="navAreas">Areas</a>
+      <a href="#/search" data-route="search" data-i18n="navSearch">Search Homes</a>
+      <a href="#/listing" data-route="listing" data-i18n="navListing">Featured Listing</a>
+      <a href="#/featured" data-route="featured" data-i18n="navFeatured">Featured Homes</a>
+      <a href="#/packages" data-route="packages" data-i18n="navPackages">Relocation Packages</a>
+      <a href="#/process" data-route="process" data-i18n="navProcess">Process</a>
+      <a href="#/faq" data-route="faq" data-i18n="navFaq">FAQ</a>
+      <a href="#/contact" data-route="contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" data-lang="he" aria-pressed="false">עב</button>
+    </div>
+    <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20real%20estate%20in%20Florida." target="_blank" rel="noopener" data-i18n="navCta">WhatsApp me</a>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#/home" data-route="home" data-i18n="navHome">Home</a>
+    <a href="#/about" data-route="about" data-i18n="navAbout">About</a>
+    <a href="#/services" data-route="services" data-i18n="navServices">Services</a>
+    <a href="#/areas" data-route="areas" data-i18n="navAreas">Areas</a>
+    <a href="#/search" data-route="search" data-i18n="navSearch">Search Homes</a>
+    <a href="#/listing" data-route="listing" data-i18n="navListing">Featured Listing</a>
+    <a href="#/featured" data-route="featured" data-i18n="navFeatured">Featured Homes</a>
+    <a href="#/packages" data-route="packages" data-i18n="navPackages">Relocation Packages</a>
+    <a href="#/process" data-route="process" data-i18n="navProcess">Process</a>
+    <a href="#/faq" data-route="faq" data-i18n="navFaq">FAQ</a>
+    <a href="#/contact" data-route="contact" data-i18n="navContact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<div class="page active" id="page-home">
+  <!-- HERO -->
+  <section class="hero">
+    <img class="bg" src="assets/hero.jpg" alt="Modern waterfront estate in South Florida at dusk, with an infinity pool and palm trees">
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-i18n="heroEyebrow">Natalia Parra · Realtor &amp; Certified Property Manager</p>
+      <h1 data-i18n-html="heroTitle">Florida, <em>beautifully</em> found.</h1>
+      <p data-i18n="heroText">A calm, personal approach to buying and selling in South Florida — clear guidance, honest advice, and every conversation in your language.</p>
+      <div class="hero-cta">
+        <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20real%20estate%20in%20Florida." target="_blank" rel="noopener" data-i18n="heroCta1">WhatsApp Natalia</a>
+        <a class="btn ghost" href="#/search" data-i18n="heroSearch">Search homes</a>
+        <a class="btn ghost" href="#/listing" data-i18n="heroCta2">View featured residence</a>
+      </div>
+      <div class="hero-meta">
+        <span><b>EN</b>&nbsp; English</span>
+        <span><b>ES</b>&nbsp; Español</span>
+        <span><b>HE</b>&nbsp; עברית</span>
+        <span data-i18n="heroMeta">Sunny Isles · Aventura · Brickell</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- HOME TEASERS -->
+  <section>
+    <div class="wrap about-grid">
+      <div class="about-img"><img src="assets/interior.jpg" alt="Sunlit luxury living room with floor-to-ceiling glass opening to the ocean"></div>
+      <div>
+        <p class="eyebrow" data-i18n="aboutEyebrow">Meet Natalia</p>
+        <h2 data-i18n-html="aboutTitle">Personal guidance, <em>from first tour</em> to closing day.</h2>
+        <p class="lead" style="margin-top:16px" data-i18n="homeMeetText">Realtor &amp; Certified Property Manager at Macken Realty — luxury experience, honest advice, and one point of contact from start to finish, in English, Spanish and Hebrew.</p>
+        <a class="btn dark" style="margin-top:24px" href="#/about" data-i18n="homeMeetBtn">Meet Natalia →</a>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="teaser-cards">
+        <a class="teaser-card" href="#/services"><h3 data-i18n="svc1t">Buy</h3><p data-i18n="svc1">Curated searches, private tours, and honest feedback on every home — so you choose with your heart and your head.</p><span data-i18n="homeExplore">Explore services →</span></a>
+        <a class="teaser-card" href="#/services"><h3 data-i18n="svc2t">Sell</h3><p data-i18n="svc2">Pricing strategy, presentation, and marketing that shows your home at its best — and brings the right buyers to your door.</p><span data-i18n="homeExplore">Explore services →</span></a>
+        <a class="teaser-card" href="#/services"><h3 data-i18n="svc3t">Relocate &amp; Invest</h3><p data-i18n="svc3">Moving to Florida from another state or country? Neighborhood guidance, virtual tours, and a plan that fits your arrival.</p><span data-i18n="homeExplore">Explore services →</span></a>
+      </div>
+    </div>
+  </section>
+  <section style="padding-top:0">
+    <div class="wrap featured">
+      <img src="assets/sands-point-balcony-view.jpg" alt="Sands Point penthouse balcony overlooking the Atlantic Ocean">
+      <div>
+        <p class="eyebrow" data-i18n="featEyebrow">Featured Residence · Sands Point Penthouse · For Rent</p>
+        <h2 data-i18n-html="featTitle">Sands Point penthouse, <em>Sunny Isles</em> oceanfront</h2>
+        <p class="lead" style="margin-top:14px" data-i18n="featText">A penthouse residence where luxury, privacy and breathtaking views come together — direct beachfront access with panoramic ocean and Intracoastal views.</p>
+        <p class="price" style="margin:16px 0">$9,500 <span style="font-family:Jost,sans-serif;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)" data-i18n="specRent">Per month · For rent</span></p>
+        <a class="btn dark" href="#/listing" data-i18n="homeListingBtn">View the listing →</a>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top:64px">
+      <p class="eyebrow" data-i18n="leasedEyebrow">Recently Leased</p>
+      <h2 data-i18n-html="leasedTitle">Homes placed, <em>clients settled</em></h2>
+      <div class="leased">
+        <article class="lease"><img src="assets/leased-lake-house-1.jpg" alt="Leased lake house backyard with a swimming pool" loading="lazy"><div class="lease-body"><h3 data-i18n="lease1t">Lake House</h3><p data-i18n="lease1">3 bed · 2 bath · Pool and a big yard, with lake views.</p><span class="amt">$4,500 <small data-i18n="perMonth">/ month</small></span></div></article>
+        <article class="lease"><img src="assets/leased-lake-house-2.jpg" alt="Leased lakefront house interior" loading="lazy"><div class="lease-body"><h3 data-i18n="lease2t">Lakefront House</h3><p data-i18n="lease2">4 bed · 2 bath · Sophisticated design with direct lake access.</p><span class="amt">$4,500 <small data-i18n="perMonth">/ month</small></span></div></article>
+        <article class="lease"><img src="assets/leased-townhouse.jpg" alt="Leased newly constructed white townhouse" loading="lazy"><div class="lease-body"><h3 data-i18n="lease3t">New Townhouse</h3><p data-i18n="lease3">4 bed · 2.5 bath · Newly constructed townhouse in a tranquil setting.</p><span class="amt">$4,500 <small data-i18n="perMonth">/ month</small></span></div></article>
+      </div>
+      <div class="pkg-banner">
+        <p data-i18n="homePkgBanner">Relocating to South Florida? Explore Natalia&rsquo;s relocation packages — starting with a free consultation call.</p>
+        <a class="btn gold" href="#/packages" data-i18n="homePkgBtn">View packages</a>
+      </div>
+      <div style="text-align:center;margin-top:56px">
+        <p class="eyebrow" data-i18n="areasEyebrow">South Florida</p>
+        <h2 data-i18n-html="areasTitle">Find your <em>corner</em> of Florida</h2>
+        <p class="lead" style="margin:16px auto 0" data-i18n="homeAreasText">Brickell · Sunny Isles Beach · Aventura · Fort Lauderdale · Hollywood · Dania Beach · West Park</p>
+        <a class="btn line" style="margin-top:24px" href="#/areas" data-i18n="homeAreasBtn">Explore areas →</a>
+      </div>
+    </div>
+  </section>
+</div><!-- /page-home -->
+<div class="page" id="page-about">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="aboutEyebrow">Meet Natalia</p><h1 data-i18n-html="aboutPageTitle">About <em>Natalia</em></h1><p data-i18n="aboutPageSub">Realtor &amp; Certified Property Manager at Macken Realty — Sunny Isles Beach, Aventura and Brickell.</p></div></div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-img reveal">
+        <img src="assets/interior.jpg" alt="Sunlit luxury living room with floor-to-ceiling glass opening to the ocean">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">Meet Natalia</p>
+        <h2 data-i18n-html="aboutTitle">Personal guidance, <em>from first tour</em> to closing day.</h2>
+        <p class="lead" data-i18n="aboutText1">Luxury living and exceptional service. With years of experience in high-end real estate at Macken Realty, Natalia curates properties that elevate lifestyles — and guides buyers, sellers, renters and investors from contract to key handover.</p>
+        <p class="lead" data-i18n="aboutText2">Whether you are relocating, investing, or finding your first Florida home, you will always know what comes next — in English, Spanish, or Hebrew.</p>
+        <div class="pillars">
+          <div class="pillar"><b data-i18n="pillar1t">Trilingual</b><span data-i18n="pillar1">English · Español · עברית</span></div>
+          <div class="pillar"><b data-i18n="pillar2t">Personal</b><span data-i18n="pillar2">One point of contact, start to finish</span></div>
+          <div class="pillar"><b data-i18n="pillar3t">Clear</b><span data-i18n="pillar3">Honest advice at every step</span></div>
+        </div>
+        <p class="sig">— Natalia Parra</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="areasEyebrow">South Florida</p>
+      <h2 data-i18n-html="aboutAreasTitle">Areas <em>served</em></h2>
+      <p class="lead" style="margin-top:14px" data-i18n="aboutAreasText">Sunny Isles Beach · Aventura · Brickell · Fort Lauderdale · Hollywood · Dania Beach · West Park — with international connections in Colombia, Israel and Santa Teresa, Costa Rica.</p>
+      <div class="langs">
+        <div class="lang-card"><div class="hello">Hello, welcome home.</div><h3>English</h3><p>Every detail explained clearly, from offer to closing.</p></div>
+        <div class="lang-card"><div class="hello">Hola, bienvenido a casa.</div><h3>Español</h3><p>Atención personal en español, en cada paso del proceso.</p></div>
+        <div class="lang-card"><div class="hello" dir="rtl" lang="he">שלום, ברוכים הבאים הביתה.</div><h3>עברית</h3><p dir="rtl" lang="he">ליווי אישי בעברית, מהשיחה הראשונה ועד קבלת המפתח.</p></div>
+      </div>
+      <a class="btn gold" style="margin-top:36px" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20real%20estate%20in%20Florida." target="_blank" rel="noopener" data-i18n="navCta">WhatsApp me</a>
+    </div>
+  </section>
+</div><!-- /page-about -->
+<div class="page" id="page-services">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="svcEyebrow">Services</p><h1 data-i18n-html="svcPageTitle">Services, <em>tailored to you</em></h1><p data-i18n="svcLead">Three ways to work together — each one tailored to your timeline, your budget, and the life you are building in Florida.</p></div></div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="svcEyebrow">Services</p>
+      <h2 data-i18n-html="svcTitle">How I can <em>help you</em></h2>
+      <p class="lead" style="margin:18px 0 56px" data-i18n="svcLead">Three ways to work together — each one tailored to your timeline, your budget, and the life you are building in Florida.</p>
+
+      <article class="svc reveal">
+        <span class="num">01</span>
+        <div>
+          <h3 data-i18n="svc1t">Buy</h3>
+          <p data-i18n="svc1">Curated searches, private tours, and honest feedback on every home — so you choose with your heart and your head.</p>
+          <a href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20real%20estate%20in%20Florida." target="_blank" rel="noopener" data-i18n="svcLink">Ask about buying →</a>
+        </div>
+        <img src="assets/waterfront.jpg" alt="Waterfront modern home with a lap pool at twilight">
+      </article>
+
+      <article class="svc reveal">
+        <span class="num">02</span>
+        <div>
+          <h3 data-i18n="svc2t">Sell</h3>
+          <p data-i18n="svc2">Pricing strategy, presentation, and marketing that shows your home at its best — and brings the right buyers to your door.</p>
+          <a href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20real%20estate%20in%20Florida." target="_blank" rel="noopener" data-i18n="svcLink2">Ask about selling →</a>
+        </div>
+        <img src="assets/kitchen.jpg" alt="Elegant kitchen with a stone island in a luxury home">
+      </article>
+
+      <article class="svc reveal">
+        <span class="num">03</span>
+        <div>
+          <h3 data-i18n="svc3t">Relocate &amp; Invest</h3>
+          <p data-i18n="svc3">Moving to Florida from another state or country? Neighborhood guidance, virtual tours, and a plan that fits your arrival.</p>
+          <a href="#/packages" data-i18n="svcLink3">Plan your move →</a>
+        </div>
+        <img src="assets/windows.jpg" alt="Bright luxury interior with expansive windows and city views">
+      </article>
+      <div class="chips" aria-label="More services">
+        <span data-i18n="chip1">CMA valuations</span><span data-i18n="chip2">Certified property management</span><span data-i18n="chip3">Investors</span><span data-i18n="chip4">International real estate</span><span data-i18n="chip5">New construction</span><span data-i18n="chip6">Rentals</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="extrasEyebrow">More Services</p>
+      <h2 data-i18n-html="extrasTitle">Everything else, <em>covered</em></h2>
+      <div class="extras">
+        <div class="extra"><h3 data-i18n="chip1">CMA valuations</h3><p data-i18n="extra1">A clear, data-backed view of what your home is worth today.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20a%20CMA%20valuation%20for%20my%20home." target="_blank" rel="noopener" data-i18n="extraAsk">Ask Natalia →</a></div>
+        <div class="extra"><h3 data-i18n="chip2">Certified property management</h3><p data-i18n="extra2">Certified, hands-on management for owners near and far.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20property%20management." target="_blank" rel="noopener" data-i18n="extraAsk">Ask Natalia →</a></div>
+        <div class="extra"><h3 data-i18n="chip3">Investors</h3><p data-i18n="extra3">Numbers-first guidance on rentals, flips and long-term holds.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20talk%20about%20investing%20in%20Florida." target="_blank" rel="noopener" data-i18n="extraAsk">Ask Natalia →</a></div>
+        <div class="extra"><h3 data-i18n="chip4">International real estate</h3><p data-i18n="extra4">Buy from abroad with virtual tours and remote closings.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20buying%20in%20Florida%20from%20abroad." target="_blank" rel="noopener" data-i18n="extraAsk">Ask Natalia →</a></div>
+        <div class="extra"><h3 data-i18n="chip5">New construction</h3><p data-i18n="extra5">Early access and honest advice on new developments.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20new%20construction." target="_blank" rel="noopener" data-i18n="extraAsk">Ask Natalia →</a></div>
+        <div class="extra"><h3 data-i18n="chip6">Rentals</h3><p data-i18n="extra6">Homes and condos for rent, matched to your lifestyle.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20rentals%20in%20Florida." target="_blank" rel="noopener" data-i18n="extraAsk">Ask Natalia →</a></div>
+        <a class="extra" href="#/search" style="text-decoration:none;display:block"><h3 data-i18n="navSearch">Search Homes</h3><p data-i18n="svcSearchText">Browse live homes for sale across South Florida, area by area.</p><span class="x-link" data-i18n="svcSearchLink">Search now →</span></a>
+      </div>
+      <div class="pkg-banner">
+        <p data-i18n="svcPkgBanner">Moving to Florida? See the Relocation Packages — free consultation first, then a plan built around you.</p>
+        <a class="btn gold" href="#/packages" data-i18n="homePkgBtn">View packages</a>
+      </div>
+    </div>
+  </section>
+</div><!-- /page-services -->
+<div class="page" id="page-listing">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="featEyebrow">Featured Residence · Sands Point Penthouse · For Rent</p><h1 data-i18n-html="listingPageTitle">Sands Point <em>Penthouse</em></h1><p data-i18n="listingPageSub">Sunny Isles Beach oceanfront · 3 bed / 2 bath / 1,820 sq ft · $9,500 per month.</p></div></div>
+
+  <!-- FEATURED -->
+  <section id="featured">
+    <div class="wrap featured">
+      <figure class="feat-main" data-lightbox data-caption="Sands Point penthouse — balcony &amp; ocean view" tabindex="0" role="button" aria-label="Enlarge photo: Sands Point penthouse balcony and ocean view">
+        <img src="assets/sands-point-balcony-view.jpg" alt="Sands Point penthouse balcony overlooking the Atlantic Ocean and the Sunny Isles pier">
+        <figcaption data-i18n="capBalcony">Balcony &amp; ocean view</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow" data-i18n="featEyebrow">Featured Residence · Sands Point Penthouse · For Rent</p>
+        <h2 data-i18n-html="featTitle">Sands Point penthouse, <em>Sunny Isles</em> oceanfront</h2>
+        <p class="lead" style="margin-top:16px" data-i18n="featText">A penthouse residence where luxury, privacy and breathtaking views come together — direct beachfront access with panoramic ocean and Intracoastal views.</p>
+        <div class="specs">
+          <div><b>3</b><span data-i18n="specBed">Bedrooms</span></div>
+          <div><b>2</b><span data-i18n="specBath">Bathrooms</span></div>
+          <div><b>1,820</b><span data-i18n="specSqft">Sq. ft.</span></div>
+          <div><b class="price">$9,500</b><span data-i18n="specRent">Per month · For rent</span></div>
+        </div>
+        <ul class="feats">
+          <li data-i18n="feat1">Direct beachfront access</li>
+          <li data-i18n="feat2">Panoramic ocean &amp; Intracoastal views</li>
+          <li data-i18n="feat3">Private tennis court</li>
+          <li data-i18n="feat4">Wet sauna &amp; jacuzzi</li>
+          <li data-i18n="feat5">Designer kitchen, custom cabinetry</li>
+          <li data-i18n="feat6">Boutique-style walk-in closet</li>
+        </ul>
+        <a class="btn dark" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20a%20private%20tour%20of%20the%20Sands%20Point%20penthouse%20in%20Sunny%20Isles." target="_blank" rel="noopener" data-i18n="featCta">Request a private tour</a>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="gallery" aria-label="Sands Point penthouse photo gallery">
+        <figure class="g-item g-living" data-lightbox data-caption="Sands Point penthouse — living room" tabindex="0" role="button" aria-label="Enlarge photo: Sands Point penthouse living room">
+          <img src="assets/sands-point-living.jpg" alt="Sands Point penthouse living room with a teal sofa and floor-to-ceiling ocean windows" loading="lazy">
+          <figcaption data-i18n="capLiving">Living room</figcaption>
+        </figure>
+        <figure class="g-item g-kitchen" data-lightbox data-caption="Sands Point penthouse — designer kitchen" tabindex="0" role="button" aria-label="Enlarge photo: Sands Point penthouse designer kitchen">
+          <img src="assets/sands-point-kitchen.jpg" alt="Sands Point penthouse designer kitchen with a marble island and walnut cabinetry" loading="lazy">
+          <figcaption data-i18n="capKitchen">Designer kitchen</figcaption>
+        </figure>
+        <figure class="g-item g-dining" data-lightbox data-caption="Sands Point penthouse — kitchen &amp; dining" tabindex="0" role="button" aria-label="Enlarge photo: Sands Point penthouse kitchen and dining area">
+          <img src="assets/sands-point-dining.jpg" alt="Sands Point penthouse open kitchen and dining area with ocean views" loading="lazy">
+          <figcaption data-i18n="capDining">Kitchen &amp; dining</figcaption>
+        </figure>
+        <figure class="g-item g-bedroom" data-lightbox data-caption="Sands Point penthouse — primary bedroom" tabindex="0" role="button" aria-label="Enlarge photo: Sands Point penthouse primary bedroom">
+          <img src="assets/sands-point-primary-bedroom.jpg" alt="Sands Point penthouse primary bedroom with panoramic ocean views" loading="lazy">
+          <figcaption data-i18n="capBedroom">Primary bedroom</figcaption>
+        </figure>
+        <figure class="g-item g-bathroom" data-lightbox data-caption="Sands Point penthouse — marble bathroom &amp; jacuzzi" tabindex="0" role="button" aria-label="Enlarge photo: Sands Point penthouse marble bathroom and jacuzzi">
+          <img src="assets/sands-point-bathroom.jpg" alt="Sands Point penthouse marble bathroom with a jacuzzi tub and glass shower" loading="lazy">
+          <figcaption data-i18n="capBathroom">Marble bathroom &amp; jacuzzi</figcaption>
+        </figure>
+        <figure class="g-item g-sauna" data-lightbox data-caption="Sands Point penthouse — wet sauna" tabindex="0" role="button" aria-label="Enlarge photo: Sands Point penthouse wet sauna">
+          <img src="assets/sands-point-wet-sauna.jpg" alt="Sands Point penthouse wet sauna and rainfall shower in blue marble" loading="lazy">
+          <figcaption data-i18n="capSauna">Wet sauna</figcaption>
+        </figure>
+      </div>
+      <p class="gallery-note" data-i18n="galleryNote">Tap any photo to view it full size</p>
+    </div>
+    <div class="wrap" style="margin-top:clamp(64px,9vw,110px)">
+      <p class="eyebrow" data-i18n="leasedEyebrow">Recently Leased</p>
+      <h2 data-i18n-html="leasedTitle">Homes placed, <em>clients settled</em></h2>
+      <div class="leased">
+        <article class="lease">
+          <img src="assets/leased-lake-house-1.jpg" alt="Leased lake house backyard with a swimming pool, patio and lake views" loading="lazy">
+          <div class="lease-body"><h3 data-i18n="lease1t">Lake House</h3><p data-i18n="lease1">3 bed · 2 bath · Pool and a big yard, with lake views.</p><span class="amt">$4,500 <small data-i18n="perMonth">/ month</small></span></div>
+        </article>
+        <article class="lease">
+          <img src="assets/leased-lake-house-2.jpg" alt="Leased lakefront house interior with a double-height living space and glass staircase" loading="lazy">
+          <div class="lease-body"><h3 data-i18n="lease2t">Lakefront House</h3><p data-i18n="lease2">4 bed · 2 bath · Sophisticated design with direct lake access.</p><span class="amt">$4,500 <small data-i18n="perMonth">/ month</small></span></div>
+        </article>
+        <article class="lease">
+          <img src="assets/leased-townhouse.jpg" alt="Leased newly constructed white townhouse with palm trees and a front lawn" loading="lazy">
+          <div class="lease-body"><h3 data-i18n="lease3t">New Townhouse</h3><p data-i18n="lease3">4 bed · 2.5 bath · Newly constructed townhouse in a tranquil setting.</p><span class="amt">$4,500 <small data-i18n="perMonth">/ month</small></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-listing -->
+<div class="page" id="page-featured">
+  <div class="page-hero"><div class="wrap">
+    <div class="fh-hero-row">
+      <div>
+        <p class="eyebrow" data-i18n="fhEyebrow">Curated Collection</p>
+        <h1 data-i18n-html="fhTitle">Featured Homes <em>For Sale</em></h1>
+        <p data-i18n="fhSub">Ten hand-picked single-family homes, $800K–$3M, active on the MLS now — selected by Natalia. Prices and availability verified December 30, 2026.</p>
+      </div>
+      <a class="btn dark" href="#/search" data-i18n="fhLiveBtn">See every listing → Live MLS Search</a>
+    </div>
+  </div></div>
+
+  <!-- FEATURED HOMES — ten active MLS single-family homes, verified Dec 30, 2026 -->
+  <section style="padding-top:clamp(48px,7vw,84px)">
+    <div class="wrap">
+      <div class="fh-grid">
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-3633-ne-24th-ave.jpg" alt="Front exterior of 3633 NE 24th Ave, Fort Lauderdale — renovated white ranch home with a curved paver driveway and palm trees" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$1,590,000</p>
+            <h3>3633 NE 24th Ave</h3>
+            <p class="fh-city">Fort Lauderdale, FL 33308</p>
+            <div class="fh-specs">
+              <div><b>3</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>4</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,103</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A12115417</p>
+            <p class="fh-desc" data-i18n="fhD1">Fully renovated in 2026 in Coral Ridge Country Club Estates — saltwater pool, oversized corner lot, and Spanish-sourced finishes throughout.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%203633%20NE%2024th%20Ave%2C%20Fort%20Lauderdale%2C%20FL%2033308%20(MLS%20%23A12115417)%20listed%20at%20%241%2C590%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%203633%20NE%2024th%20Ave%2C%20Fort%20Lauderdale%2C%20FL%2033308%20(MLS%20%23A12115417).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-65-isle-of-venice.jpg" alt="Aerial view of 65 Isle of Venice Dr, Fort Lauderdale — white waterfront townhouse residence with terraces among palm trees in Las Olas Isles" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$2,695,000</p>
+            <h3>65 Isle of Venice Dr</h3>
+            <p class="fh-city">Fort Lauderdale, FL 33301</p>
+            <div class="fh-specs">
+              <div><b>4</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>4.5</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>3,444</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #B26099664</p>
+            <p class="fh-desc" data-i18n="fhD2">Gated Las Olas Isles waterfront living with a deeded 65-foot boat slip, no fixed bridges, and balconies over the water.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%2065%20Isle%20of%20Venice%20Dr%2C%20Fort%20Lauderdale%2C%20FL%2033301%20(MLS%20%23B26099664)%20listed%20at%20%242%2C695%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%2065%20Isle%20of%20Venice%20Dr%2C%20Fort%20Lauderdale%2C%20FL%2033301%20(MLS%20%23B26099664).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-21111-ne-38th-ave.jpg" alt="Front exterior of 21111 NE 38th Ave #73, Aventura — Mediterranean-style waterfront residence with a paver courtyard at The Courtyards at The Point" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$2,500,000</p>
+            <h3>21111 NE 38th Ave #73</h3>
+            <p class="fh-city">Aventura, FL 33180</p>
+            <div class="fh-specs">
+              <div><b>3</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>3.5</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>3,200</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A12138794</p>
+            <p class="fh-desc" data-i18n="fhD3">Waterfront residence at The Courtyards at The Point — private elevator, Jerusalem stone floors, and a patio made for watching the yachts go by.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%2021111%20NE%2038th%20Ave%20%2373%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12138794)%20listed%20at%20%242%2C500%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%2021111%20NE%2038th%20Ave%20%2373%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12138794).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-3703-ne-199th-st.jpg" alt="Pool and rear exterior of 3703 NE 199th St, Aventura — two-story white pool home in Country Club Estates" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$2,395,000</p>
+            <h3>3703 NE 199th St</h3>
+            <p class="fh-city">Aventura, FL 33180</p>
+            <div class="fh-specs">
+              <div><b>3</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>3</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,970</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A12115815</p>
+            <p class="fh-desc" data-i18n="fhD4">Rare two-story pool home in gated Country Club Estates, along the Turnberry golf course, with soaring 22-foot ceilings.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%203703%20NE%20199th%20St%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12115815)%20listed%20at%20%242%2C395%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%203703%20NE%20199th%20St%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12115815).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-3191-ne-211th-ter.jpg" alt="Front exterior of 3191 NE 211th Ter, Aventura — white two-story home with an arched entry in Aventura Lakes" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$1,795,000</p>
+            <h3>3191 NE 211th Ter</h3>
+            <p class="fh-city">Aventura, FL 33180</p>
+            <div class="fh-specs">
+              <div><b>4</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>3</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,949</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A12097980</p>
+            <p class="fh-desc" data-i18n="fhD5">Open, sun-filled living in guard-gated Aventura Lakes — high ceilings, built-ins, and a huge primary suite.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%203191%20NE%20211th%20Ter%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12097980)%20listed%20at%20%241%2C795%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%203191%20NE%20211th%20Ter%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12097980).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-21033-ne-32nd-ave.jpg" alt="Pool terrace of 21033 NE 32nd Ave, Aventura — waterfront pool home in Aventura Lakes Phase II" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$1,600,000</p>
+            <h3>21033 NE 32nd Ave</h3>
+            <p class="fh-city">Aventura, FL 33180</p>
+            <div class="fh-specs">
+              <div><b>4</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>3</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,622</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A12139222</p>
+            <p class="fh-desc" data-i18n="fhD6">Waterfront pool home in Aventura Lakes Phase II, with tranquil preserve and water views and a den off the primary suite.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%2021033%20NE%2032nd%20Ave%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12139222)%20listed%20at%20%241%2C600%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%2021033%20NE%2032nd%20Ave%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12139222).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-3188-ne-211th-ter.jpg" alt="Front exterior of 3188 NE 211th Ter, Aventura — reimagined two-story white home in Aventura Lakes" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$2,299,000</p>
+            <h3>3188 NE 211th Ter</h3>
+            <p class="fh-city">Aventura, FL 33180</p>
+            <div class="fh-specs">
+              <div><b>5</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>4.5</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,949</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A12013517</p>
+            <p class="fh-desc" data-i18n="fhD7">Exquisitely reimagined in Aventura Lakes — glass staircase, impact glass, and three en-suite bedrooms.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%203188%20NE%20211th%20Ter%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12013517)%20listed%20at%20%242%2C299%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%203188%20NE%20211th%20Ter%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12013517).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-21156-ne-33rd-ave.jpg" alt="Primary suite of 21156 NE 33rd Ave, Aventura — bright, modern renovated interior with white oak floors in Aventura Lakes" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$2,048,500</p>
+            <h3>21156 NE 33rd Ave</h3>
+            <p class="fh-city">Aventura, FL 33180</p>
+            <div class="fh-specs">
+              <div><b>5</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>4.5</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,877</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A12037107</p>
+            <p class="fh-desc" data-i18n="fhD8">Modern, move-in-ready pool residence in Aventura Lakes — white oak and marble floors, glass staircase, and an oversized primary suite.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%2021156%20NE%2033rd%20Ave%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12037107)%20listed%20at%20%242%2C048%2C500.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%2021156%20NE%2033rd%20Ave%2C%20Aventura%2C%20FL%2033180%20(MLS%20%23A12037107).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-2046-ne-15th-st.jpg" alt="Front exterior of 2046 NE 15th St, Fort Lauderdale — white home with dark tile roof and palm trees in Lauder Gate Isles" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$1,899,999</p>
+            <h3>2046 NE 15th St</h3>
+            <p class="fh-city">Fort Lauderdale, FL 33304</p>
+            <div class="fh-specs">
+              <div><b>5</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>4</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,762</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #A11977260</p>
+            <p class="fh-desc" data-i18n="fhD9">Five-bedroom residence in Lauder Gate Isles with generous entertaining spaces, a home office, and a kitchen that opens to the living areas.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%202046%20NE%2015th%20St%2C%20Fort%20Lauderdale%2C%20FL%2033304%20(MLS%20%23A11977260)%20listed%20at%20%241%2C899%2C999.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%202046%20NE%2015th%20St%2C%20Fort%20Lauderdale%2C%20FL%2033304%20(MLS%20%23A11977260).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fh-card">
+          <div class="fh-photo"><img src="assets/home-625-ne-15th-ave.jpg" alt="Pool terrace of 625 NE 15th Ave, Fort Lauderdale — Mediterranean-style home with barrel tile roof in Victoria Park" loading="lazy"><span class="fh-badge" data-i18n="fhActive">Active · For Sale</span></div>
+          <div class="fh-body">
+            <p class="fh-price">$1,500,000</p>
+            <h3>625 NE 15th Ave</h3>
+            <p class="fh-city">Fort Lauderdale, FL 33304</p>
+            <div class="fh-specs">
+              <div><b>5</b><span data-i18n="specBed">Bedrooms</span></div>
+              <div><b>4</b><span data-i18n="specBath">Bathrooms</span></div>
+              <div><b>2,491</b><span data-i18n="specSqft">Sq. ft.</span></div>
+            </div>
+            <p class="fh-mls">MLS #B26105512</p>
+            <p class="fh-desc" data-i18n="fhD10">Beautifully appointed Victoria Park residence — open-concept kitchen, versatile den, and a private upstairs primary retreat.</p>
+            <div class="fh-btns">
+              <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20interested%20in%20the%20home%20at%20625%20NE%2015th%20Ave%2C%20Fort%20Lauderdale%2C%20FL%2033304%20(MLS%20%23B26105512)%20listed%20at%20%241%2C500%2C000.%20Could%20you%20tell%20me%20more%20about%20it%3F" target="_blank" rel="noopener" data-i18n="fhAsk">Ask Natalia about this home</a>
+              <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20book%20a%20tour%20of%20the%20home%20at%20625%20NE%2015th%20Ave%2C%20Fort%20Lauderdale%2C%20FL%2033304%20(MLS%20%23B26105512).%20When%20can%20we%20see%20it%3F" target="_blank" rel="noopener" data-i18n="fhTour">Book a tour</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="fh-note" data-i18n="fhNote">Listing information courtesy of Beaches MLS / MIAMI MLS via public portals; each home is listed by its listing brokerage. Natalia Parra, Macken Realty, can represent you as buyer&rsquo;s agent on any of these homes at no cost to you. Availability can change — message Natalia to confirm before planning a visit.</p>
+    </div>
+  </section>
+</div><!-- /page-featured -->
+<div class="page" id="page-areas">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="areasEyebrow">South Florida</p><h1 data-i18n-html="areasTitle">Find your <em>corner</em> of Florida</h1><p data-i18n="areasLead">From bayfront towers to quiet tree-lined streets, every neighborhood lives differently. Also serving Hollywood, West Park and Dania Beach, with international connections in Colombia, Israel and Santa Teresa, Costa Rica.</p></div></div>
+
+  <!-- AREAS -->
+  <section id="areas">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="areasEyebrow">South Florida</p>
+      <h2 data-i18n-html="areasTitle">Find your <em>corner</em> of Florida</h2>
+      <p class="lead" style="margin-top:18px" data-i18n="areasLead">From bayfront towers to quiet tree-lined streets, every neighborhood lives differently. Also serving Hollywood, West Park and Dania Beach, with international connections in Colombia, Israel and Santa Teresa, Costa Rica.</p>
+      <div class="hoods">
+        <a class="hood h-a reveal" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Brickell." target="_blank" rel="noopener">
+          <img src="assets/skyline.jpg" alt="Miami skyline and Biscayne Bay at sunset">
+          <div><h3>Brickell</h3><p data-i18n="hood1">Bay views, energy, and a skyline that never sleeps.</p></div>
+        </a>
+        <a class="hood h-b reveal" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Sunny%20Isles%20Beach." target="_blank" rel="noopener">
+          <img src="assets/interior.jpg" alt="Oceanfront living room filled with natural light">
+          <div><h3>Sunny Isles</h3><p data-i18n="hood2">Oceanfront towers and resort-style calm.</p></div>
+        </a>
+        <a class="hood h-c reveal" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Aventura." target="_blank" rel="noopener">
+          <img src="assets/waterfront.jpg" alt="Modern waterfront home at dusk with a lap pool">
+          <div><h3>Aventura</h3><p data-i18n="hood3">Waterways, green streets, and everyday ease.</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="area-row"><img src="assets/skyline.jpg" alt="Miami skyline and Biscayne Bay at sunset"><div><h3>Brickell</h3><p data-i18n="hood1">Bay views, energy, and a skyline that never sleeps.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Brickell." target="_blank" rel="noopener" data-i18n="areaAsk">Ask about this area →</a></div></div>
+      <div class="area-row"><img src="assets/interior.jpg" alt="Oceanfront living room filled with natural light"><div><h3>Sunny Isles Beach</h3><p data-i18n="hood2">Oceanfront towers and resort-style calm.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Sunny%20Isles%20Beach." target="_blank" rel="noopener" data-i18n="areaAsk">Ask about this area →</a></div></div>
+      <div class="area-row"><img src="assets/waterfront.jpg" alt="Modern waterfront home at dusk with a lap pool"><div><h3>Aventura</h3><p data-i18n="hood3">Waterways, green streets, and everyday ease.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Aventura." target="_blank" rel="noopener" data-i18n="areaAsk">Ask about this area →</a></div></div>
+      <div class="area-row"><img src="assets/hero.jpg" alt="Waterfront estate in Fort Lauderdale at dusk"><div><h3>Fort Lauderdale</h3><p data-i18n="areaFL">The boating capital — winding canals, waterfront homes and the boutiques and dining of Las Olas Boulevard.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Fort%20Lauderdale." target="_blank" rel="noopener" data-i18n="areaAsk">Ask about this area →</a></div></div>
+      <div class="area-row"><img src="assets/windows.jpg" alt="Bright interior with expansive windows in Hollywood, Florida"><div><h3>Hollywood</h3><p data-i18n="areaHW">A classic beach town with its famous Broadwalk, live music and an easy, family-friendly pace.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Hollywood." target="_blank" rel="noopener" data-i18n="areaAsk">Ask about this area →</a></div></div>
+      <div class="area-row"><img src="assets/kitchen.jpg" alt="Elegant kitchen in a Dania Beach home"><div><h3>Dania Beach</h3><p data-i18n="areaDB">Quiet and welcoming, minutes from the airport, the marina and wide sandy beaches.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20Dania%20Beach." target="_blank" rel="noopener" data-i18n="areaAsk">Ask about this area →</a></div></div>
+      <div class="area-row"><img src="assets/leased-townhouse.jpg" alt="New townhouse in West Park, Florida"><div><h3>West Park</h3><p data-i18n="areaWP">Value and growth right next to Hollywood — an up-and-coming neighborhood for buyers and investors.</p><a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20ask%20about%20West%20Park." target="_blank" rel="noopener" data-i18n="areaAsk">Ask about this area →</a></div></div>
+    </div>
+  </section>
+</div><!-- /page-areas -->
+<div class="page" id="page-search">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="srchEyebrow">Home Search</p><h1 data-i18n-html="srchTitle">Search Homes in <em>South Florida</em></h1><p data-i18n="srchSub">Search every live MLS listing in South Florida — for sale and for rent — powered by Natalia&rsquo;s MLS (Beaches MLS &amp; MIAMI MLS). Found a home you like? Message Natalia and she&rsquo;ll arrange your private tour.</p></div></div>
+
+  <!-- HOME SEARCH / IDX — links out to the live Matrix (Southeast Florida MLS) public IDX portal -->
+  <section id="search" style="padding-top:clamp(48px,7vw,84px)">
+    <div class="wrap">
+      <div class="srch-live-strip" data-i18n="srchLiveStrip">Live MLS search — updated throughout the day. Listings provided by Beaches MLS &amp; MIAMI MLS.</div>
+      <div class="mls-panel">
+        <h2 data-i18n-html="idxPanelTitle">Search every live MLS listing in <em>South Florida</em></h2>
+        <p data-i18n="idxPanelText">The live MLS search opens in the official MLS portal, where you can browse and filter every home for sale and for rent across South Florida — updated throughout the day.</p>
+        <a class="btn gold" href="https://sef.mlsmatrix.com/Matrix/public/IDX.aspx?idx=280d1c36" target="_blank" rel="noopener" data-i18n="idxPanelBtn">Open the full MLS search →</a>
+      </div>
+      <p class="idx-disclaimer" data-i18n="idxDisclaimer">The data relating to real estate for sale on this website comes in part from the Beaches MLS and MIAMI MLS Internet Data Exchange programs. Information is provided for consumers&rsquo; personal, non-commercial use and may not be used for any purpose other than to identify prospective properties for purchase or lease. Data is deemed reliable but not guaranteed.</p>
+
+      <div class="intent-grid">
+        <div class="intent">
+          <h3 data-i18n="intentBuyT">Buy</h3>
+          <p data-i18n="intentBuy">See homes for sale across South Florida, area by area.</p>
+          <button class="btn gold" type="button" id="intentBuyBtn" data-i18n="intentBuyBtn">Browse areas ↓</button>
+        </div>
+        <div class="intent">
+          <h3 data-i18n="intentRentT">Rent</h3>
+          <p data-i18n="intentRent">Find a rental — message Natalia for today&rsquo;s rental list.</p>
+          <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27m%20looking%20to%20rent%20in%20South%20Florida" target="_blank" rel="noopener" data-i18n="intentRentBtn">Ask about rentals →</a>
+        </div>
+        <div class="intent">
+          <h3 data-i18n="intentSellT">Sell</h3>
+          <p data-i18n="intentSell">What is your home worth? Get a free, no-pressure valuation from Natalia.</p>
+          <a class="btn line" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20a%20free%20valuation%20of%20my%20home" target="_blank" rel="noopener" data-i18n="intentSellBtn">Free valuation →</a>
+        </div>
+      </div>
+
+      <div id="areaSearch" style="margin-top:clamp(56px,8vw,90px)">
+        <p class="eyebrow" data-i18n="areasEyebrow">South Florida</p>
+        <h2 data-i18n-html="popularTitle">Popular <em>searches</em></h2>
+        <p class="lead" style="margin-top:14px" data-i18n="popularText">Use the live MLS search above to explore any of these areas — or learn more about each neighborhood first.</p>
+        <div class="popular-row">
+          <a href="#/areas">Sunny Isles Beach</a>
+          <a href="#/areas">Aventura</a>
+          <a href="#/areas">Brickell</a>
+          <a href="#/areas">Fort Lauderdale</a>
+          <a href="#/areas" data-i18n="popularAll">All areas →</a>
+        </div>
+      </div>
+
+      <div class="srch-cta">
+        <h3 data-i18n-html="srchCtaTitle">Want new listings <em>sent to you first?</em></h3>
+        <p data-i18n="srchCtaText">Tell Natalia your area, budget and bedrooms, and she&rsquo;ll send matching homes as they hit the market.</p>
+        <a class="btn gold" href="https://wa.me/13054817313?text=START" target="_blank" rel="noopener" data-i18n="srchCtaBtn">Start on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</div><!-- /page-search -->
+<div class="page" id="page-process">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="procEyebrow">The Process</p><h1 data-i18n-html="procTitle">Simple, clear, <em>step by step</em></h1><p data-i18n="procPageSub">From the first conversation to keys in hand — and beyond.</p></div></div>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="procEyebrow">The Process</p>
+      <h2 data-i18n-html="procTitle">Simple, clear, <em>step by step</em></h2>
+      <div class="steps">
+        <div class="step reveal"><span class="n">1</span><h3 data-i18n="step1t">Conversation</h3><p data-i18n="step1">A relaxed first call or message — your goals, timeline, and questions, in your language.</p></div>
+        <div class="step reveal"><span class="n">2</span><h3 data-i18n="step2t">Strategy</h3><p data-i18n="step2">A tailored plan: areas, budget, financing readiness, and what to expect at each stage.</p></div>
+        <div class="step reveal"><span class="n">3</span><h3 data-i18n="step3t">Tours &amp; Offers</h3><p data-i18n="step3">Private tours or virtual walkthroughs, honest feedback, and offers negotiated in your interest.</p></div>
+        <div class="step reveal"><span class="n">4</span><h3 data-i18n="step4t">Closing &amp; Beyond</h3><p data-i18n="step4">Inspections, paperwork, and keys — with Natalia beside you until the very end, and after.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;text-align:center">
+    <div class="wrap">
+      <h2 data-i18n-html="procCtaTitle">Ready for <em>step one?</em></h2>
+      <p class="lead" style="margin:14px auto 26px" data-i18n="procCtaText">It starts with a relaxed conversation — no pressure, in your language.</p>
+      <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20start%20with%20a%20conversation%20about%20Florida%20real%20estate." target="_blank" rel="noopener" data-i18n="contactCta">WhatsApp Natalia</a>
+    </div>
+  </section>
+</div><!-- /page-process -->
+<div class="page" id="page-packages">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="pkgEyebrow">Relocation Packages</p><h1 data-i18n-html="pkgTitle">Relocation <em>Packages</em></h1><p data-i18n="pkgLead">Moving to South Florida? Choose the level of support you need — Natalia guides you personally, from contract to keys.</p></div></div>
+
+  <!-- RELOCATION PACKAGES -->
+  <section class="packages" id="packages">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="pkgEyebrow">Relocation Packages</p>
+      <h2 data-i18n-html="pkgTitle">Relocation <em>Packages</em></h2>
+      <p class="lead" style="margin-top:18px" data-i18n="pkgLead">Moving to South Florida? Choose the level of support you need — Natalia guides you personally, from contract to keys.</p>
+
+      <div class="pkg-banner reveal">
+        <p data-i18n="pkgBannerText">Before you pay anything, book a free consultation call with Natalia — she explains each package and helps you choose.</p>
+        <a class="btn gold" href="https://wa.me/13054817313" target="_blank" rel="noopener" data-i18n="pkgBannerBtn">Book a free call</a>
+      </div>
+
+      <div class="pkg-grid">
+        <article class="pkg-card reveal">
+          <h3 data-i18n="pkg1t">Explore South Florida</h3>
+          <p class="pkg-price" data-i18n="pkg1Price">FREE</p>
+          <ul class="pkg-list">
+            <li data-i18n="pkg1f1">45-minute video consultation (English / Spanish / Hebrew)</li>
+            <li data-i18n="pkg1f2">Personalized neighborhood guide — Sunny Isles vs Aventura vs Brickell vs Fort Lauderdale</li>
+            <li data-i18n="pkg1f3">Real numbers breakdown (prices, HOA, insurance, taxes)</li>
+            <li data-i18n="pkg1f4">Buy / rent / invest roadmap</li>
+          </ul>
+          <a class="btn line pkg-btn" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20reserve%20the%20Explore%20South%20Florida%20relocation%20package%20(FREE)." target="_blank" rel="noopener" data-i18n="pkgReserve">Reserve</a>
+        </article>
+
+        <article class="pkg-card popular reveal">
+          <span class="pkg-badge" data-i18n="pkgPopular">Most Popular</span>
+          <h3 data-i18n="pkg2t">South Florida Preview Tour</h3>
+          <p class="pkg-price" data-i18n="pkg2Price">$495</p>
+          <ul class="pkg-list">
+            <li data-i18n="pkg2f1">2 full days of private guided tours with Natalia (10–12 pre-qualified homes / rentals)</li>
+            <li data-i18n="pkg2f2">Neighborhood &amp; lifestyle orientation</li>
+            <li data-i18n="pkg2f3">Welcome Packet + Florida buying guide</li>
+            <li data-i18n="pkg2f4">Florida essentials session (taxes, Homestead, insurance, HOA rules, closing costs)</li>
+            <li data-i18n="pkg2f5">100% credited back at closing when buying with Natalia</li>
+            <li data-i18n="pkg2f6">Client arranges own travel / hotel</li>
+          </ul>
+          <a class="btn pkg-btn" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20reserve%20the%20South%20Florida%20Preview%20Tour%20relocation%20package%20(%24495)." target="_blank" rel="noopener" data-i18n="pkgReserve">Reserve</a>
+        </article>
+
+        <article class="pkg-card reveal">
+          <h3 data-i18n="pkg3t">Signature Relocation</h3>
+          <p class="pkg-price" data-i18n="pkg3Price">$1,450</p>
+          <ul class="pkg-list">
+            <li data-i18n="pkg3f1">Everything in Preview Tour + a third tour day and rental search with lease negotiation</li>
+            <li data-i18n="pkg3f2">Lender / attorney / CPA / title / insurance / mover coordination (incl. foreign-national loans)</li>
+            <li data-i18n="pkg3f3">Settling-in setup (utilities, internet, HOA onboarding, driver&rsquo;s license &amp; banking guidance)</li>
+            <li data-i18n="pkg3f4">School orientation</li>
+            <li data-i18n="pkg3f5">90 days WhatsApp support after move-in</li>
+            <li data-i18n="pkg3f6">$1,000 credited back at closing</li>
+          </ul>
+          <a class="btn line pkg-btn" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20reserve%20the%20Signature%20Relocation%20package%20(%241%2C450)." target="_blank" rel="noopener" data-i18n="pkgReserve">Reserve</a>
+        </article>
+
+        <article class="pkg-card reveal">
+          <h3 data-i18n="pkg4t">International Buyer — Remote Closing</h3>
+          <p class="pkg-price" data-i18n="pkg4Price">$0 upfront</p>
+          <ul class="pkg-list">
+            <li data-i18n="pkg4f1">Live video tours of finalists</li>
+            <li data-i18n="pkg4f2">Foreign-national financing &amp; LLC introductions</li>
+            <li data-i18n="pkg4f3">Full carrying-cost review in USD</li>
+            <li data-i18n="pkg4f4">Remote closing — sign from your country</li>
+            <li data-i18n="pkg4f5">Paid only by standard commission at closing</li>
+          </ul>
+          <a class="btn line pkg-btn" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%27d%20like%20to%20reserve%20the%20International%20Buyer%20%E2%80%94%20Remote%20Closing%20relocation%20package%20(%240%20upfront)." target="_blank" rel="noopener" data-i18n="pkgReserve">Reserve</a>
+        </article>
+      </div>
+
+      <div class="pkg-how reveal">
+        <h3 data-i18n="pkgHowTitle">How it works</h3>
+        <div class="pkg-steps">
+          <div class="pkg-step"><span class="pn">1</span><p data-i18n="pkgStep1">Book your free consultation call</p></div>
+          <div class="pkg-step"><span class="pn">2</span><p data-i18n="pkgStep2">Choose a package and sign with Natalia</p></div>
+          <div class="pkg-step"><span class="pn">3</span><p data-i18n="pkgStep3">Pay the package fee upfront — Zelle or ACH transfer (details provided at signing)</p></div>
+          <div class="pkg-step"><span class="pn">4</span><p data-i18n="pkgStep4">Natalia starts your relocation plan</p></div>
+        </div>
+        <p class="pkg-note" data-i18n="pkgNote">Package fees are separate from real estate commission; third-party costs are paid directly by the client.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section id="languages">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="langEyebrow">In Your Language</p>
+      <h2 data-i18n-html="langTitle">Say hello, <em>your way</em></h2>
+      <div class="langs">
+        <div class="lang-card reveal"><div class="hello">Hello, welcome home.</div><h3>English</h3><p>Every detail explained clearly, from offer to closing.</p></div>
+        <div class="lang-card reveal"><div class="hello">Hola, bienvenido a casa.</div><h3>Español</h3><p>Atención personal en español, en cada paso del proceso.</p></div>
+        <div class="lang-card reveal"><div class="hello" dir="rtl" lang="he">שלום, ברוכים הבאים הביתה.</div><h3>עברית</h3><p dir="rtl" lang="he">ליווי אישי בעברית, מהשיחה הראשונה ועד קבלת המפתח.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+</div><!-- /page-packages -->
+<div class="page" id="page-faq">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="faqEyebrow">Questions</p><h1 data-i18n-html="faqTitle">Before you <em>ask</em></h1><p data-i18n="faqPageSub">Quick answers — and Natalia is one WhatsApp message away for everything else.</p></div></div>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:clamp(56px,8vw,100px)">
+    <div class="wrap">
+      <p class="eyebrow" style="text-align:center" data-i18n="faqEyebrow">Questions</p>
+      <h2 style="text-align:center" data-i18n-html="faqTitle">Before you <em>ask</em></h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="faq1q">I am moving to Florida from abroad. Can you help remotely?</summary>
+          <p data-i18n="faq1a">Yes. Virtual tours, video calls, and step-by-step guidance in English, Spanish, or Hebrew make it possible to search, offer, and close from wherever you are.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq2q">How do we start?</summary>
+          <p data-i18n="faq2a">Send Natalia a WhatsApp message at 305-481-7313, or find her on Instagram at @natalia_realtorflorida. Tell her what you are looking for, and she will reply personally to arrange a first conversation.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq3q">Do you work with first-time buyers?</summary>
+          <p data-i18n="faq3a">Absolutely. First purchases come with many questions — financing, inspections, closing costs — and each one gets a clear, patient answer.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq4q">What should I do before selling my home?</summary>
+          <p data-i18n="faq4a">Start with a pricing and presentation conversation. Small improvements and the right launch strategy often make a meaningful difference to the final result.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq5q">Do you offer relocation packages?</summary>
+          <p><span data-i18n="faq5a">Yes — from a free Explore consultation to a full Signature Relocation. See the options on the</span> <a href="#/packages" data-i18n="faq5link">Relocation Packages page</a><span data-i18n="faq5b">, and book a free consultation call before you pay anything.</span></p>
+        </details>
+        <details>
+          <summary data-i18n="faq6q">Can I buy from abroad and close remotely?</summary>
+          <p data-i18n="faq6a">Yes. Live video tours, foreign-national financing guidance and fully remote closings let you buy from your own country — with every step explained in English, Spanish or Hebrew.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-faq -->
+<div class="page" id="page-contact">
+  <div class="page-hero"><div class="wrap"><p class="eyebrow" data-i18n="contactEyebrow">Begin</p><h1 data-i18n-html="contactPageTitle">Let&rsquo;s <em>talk</em></h1><p data-i18n="contactPageSub">WhatsApp, phone, email or Instagram — in English, Spanish or Hebrew. Relocating? Your first consultation call about the packages is free.</p></div></div>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <img class="bg" src="assets/skyline.jpg" alt="" aria-hidden="true">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--gold2)" data-i18n="contactEyebrow">Begin</p>
+      <h2 data-i18n-html="contactTitle">Your Florida home<br><em style="color:var(--gold2)">is waiting.</em></h2>
+      <p data-i18n="contactText">Message Natalia on WhatsApp — in English, Spanish, or Hebrew — and tell her what home looks like to you.</p>
+      <div class="contact-cta">
+        <a class="btn gold" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20real%20estate%20in%20Florida." target="_blank" rel="noopener" data-i18n="contactCta">WhatsApp Natalia</a>
+        <a class="btn ghost" href="tel:+13054817313" data-i18n="callBtn">Call 305-481-7313</a>
+        <a class="btn ghost" href="https://www.instagram.com/natalia_realtorflorida/" target="_blank" rel="noopener">Instagram</a>
+        <button class="btn ghost" type="button" id="copyHandle" data-i18n="copyBtn">Copy handle</button>
+      </div>
+      <p class="handle">Natalia Parra · Florida Real Estate</p>
+      <div class="contact-grid">
+        <div class="contact-card"><b>WhatsApp</b><a href="https://wa.me/13054817313" target="_blank" rel="noopener">305-481-7313</a><p data-i18n="ccWa">Fastest reply — in your language.</p></div>
+        <div class="contact-card"><b data-i18n="ccCallB">Call</b><a href="tel:+13054817313">305-481-7313</a><p data-i18n="ccCall">Business phone, Macken Realty.</p></div>
+        <div class="contact-card"><b>Email</b><a href="mailto:nataliarealtorflorida@gmail.com">nataliarealtorflorida@gmail.com</a><p data-i18n="ccEmail">For documents and longer questions.</p></div>
+        <div class="contact-card"><b>Instagram</b><a href="https://www.instagram.com/natalia_realtorflorida/" target="_blank" rel="noopener">@natalia_realtorflorida</a><p data-i18n="ccIg">Listings, tours and Florida life, daily.</p></div>
+      </div>
+      <p style="margin-top:30px;color:rgba(255,255,255,.8)" data-i18n="ccAreas">Serving Sunny Isles Beach · Aventura · Brickell · Fort Lauderdale · Hollywood · Dania Beach · West Park — English · Español · עברית</p>
+      <a class="btn gold" style="margin-top:10px" href="#/packages" data-i18n="ccPkgBtn">Free relocation consultation →</a>
+    </div>
+  </section>
+</div><!-- /page-contact -->
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span style="letter-spacing:.22em">NATALIA PARRA · FLORIDA REAL ESTATE</span>
+    <span>© <span id="year">2026</span> Natalia Parra · <span data-i18n="footTag">Florida Real Estate</span></span>
+    <a href="https://www.instagram.com/natalia_realtorflorida/" target="_blank" rel="noopener">Instagram · @natalia_realtorflorida</a>
+    <a href="mailto:Nataliarealtorflorida@gmail.com">Nataliarealtorflorida@gmail.com</a><span data-i18n="footNote">Equal Housing Opportunity</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/13054817313?text=Hello%20Natalia%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20real%20estate%20in%20Florida." target="_blank" rel="noopener" aria-label="Chat with Natalia on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg><span data-i18n="waFloat">WhatsApp</span></a>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Sands Point penthouse photos">
+  <figure>
+    <img id="lbImg" src="assets/sands-point-balcony-view.jpg" alt="">
+    <figcaption><b id="lbCount"></b>&nbsp; <span id="lbCaption"></span></figcaption>
+  </figure>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous photo">&#8249;</button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next photo">&#8250;</button>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close photo viewer">&#10005;</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* Failsafe router: pages are hidden until a script activates one. If the main
+   script below is blocked or fails in the visitor's browser, this independent
+   block still shows the requested page instead of a blank website. */
+(function(){
+  var ROUTES = ["home","about","services","areas","search","listing","featured","packages","process","faq","contact"];
+  function ensurePage(){
+    var h = location.hash.replace(/^#\/?/, "").split("?")[0];
+    var route = ROUTES.indexOf(h) >= 0 ? h : "home";
+    var target = document.getElementById("page-" + route);
+    if (!target || target.classList.contains("active")) return;
+    var pages = document.querySelectorAll(".page");
+    for (var i = 0; i < pages.length; i++) pages[i].classList.remove("active");
+    target.classList.add("active");
+    var hd = document.getElementById("header");
+    if (hd) hd.classList.toggle("inner", route !== "home");
+    var links = document.querySelectorAll("[data-route]");
+    for (var j = 0; j < links.length; j++) links[j].classList.toggle("active", links[j].getAttribute("data-route") === route);
+  }
+  ensurePage();
+  window.addEventListener("load", ensurePage);
+  window.addEventListener("hashchange", ensurePage);
+})();
+</script>
+<script>
+var I18N = {
+en:{},
+es:{
+  brandSub:"Bienes Raíces en Florida",navHome:"Inicio",navListing:"Propiedad Destacada",navFaq:"Preguntas",homeMeetText:"Realtor y administradora certificada en Macken Realty — experiencia en lujo, consejos honestos y un solo contacto de principio a fin, en inglés, español y hebreo.",homeMeetBtn:"Conoce a Natalia →",homeExplore:"Ver servicios →",homeListingBtn:"Ver la propiedad →",homePkgBanner:"¿Te mudas al sur de la Florida? Explora los paquetes de relocalización de Natalia — empezando con una llamada de consulta gratuita.",homePkgBtn:"Ver paquetes",homeAreasText:"Brickell · Sunny Isles Beach · Aventura · Fort Lauderdale · Hollywood · Dania Beach · West Park",homeAreasBtn:"Explorar zonas →",aboutPageTitle:"Sobre <em>Natalia</em>",aboutPageSub:"Realtor y administradora certificada en Macken Realty — Sunny Isles Beach, Aventura y Brickell.",aboutAreasTitle:"Zonas <em>atendidas</em>",aboutAreasText:"Sunny Isles Beach · Aventura · Brickell · Fort Lauderdale · Hollywood · Dania Beach · West Park — con conexiones internacionales en Colombia, Israel y Santa Teresa, Costa Rica.",svcPageTitle:"Servicios, <em>a tu medida</em>",extrasEyebrow:"Más servicios",extrasTitle:"Todo lo demás, <em>cubierto</em>",extra1:"Una visión clara y basada en datos de cuánto vale tu casa hoy.",extra2:"Administración certificada y práctica para propietarios cercanos y lejanos.",extra3:"Guía con números claros sobre alquileres, renovaciones e inversión a largo plazo.",extra4:"Compra desde el extranjero con visitas virtuales y cierres remotos.",extra5:"Acceso anticipado y consejos honestos sobre nuevos desarrollos.",extra6:"Casas y condominios en alquiler, a tu estilo de vida.",extraAsk:"Preguntar a Natalia →",svcPkgBanner:"¿Te mudas a Florida? Mira los Paquetes de Relocalización — primero una consulta gratuita y luego un plan a tu medida.",listingPageTitle:"Penthouse <em>Sands Point</em>",listingPageSub:"Sunny Isles Beach frente al océano · 3 hab. / 2 baños / 1,820 pies² · $9,500 por mes.",areaAsk:"Preguntar por esta zona →",areaFL:"La capital de la navegación — canales, casas frente al agua y las boutiques y restaurantes de Las Olas Boulevard.",areaHW:"Un clásico pueblo de playa con su famoso Broadwalk, música en vivo y un ritmo familiar y relajado.",areaDB:"Tranquila y acogedora, a minutos del aeropuerto, la marina y amplias playas de arena.",areaWP:"Valor y crecimiento junto a Hollywood — un vecindario en ascenso para compradores e inversionistas.",procPageSub:"Desde la primera conversación hasta las llaves en mano — y más allá.",procCtaTitle:"¿Lista para el <em>primer paso?</em>",procCtaText:"Todo empieza con una conversación relajada — sin presión, en tu idioma.",faqPageSub:"Respuestas rápidas — y Natalia está a un mensaje de WhatsApp para todo lo demás.",faq5q:"¿Ofreces paquetes de relocalización?",faq5a:"Sí — desde una consulta gratuita Explore hasta la Relocalización Signature completa. Mira las opciones en la",faq5link:"página de Paquetes de Relocalización",faq5b:", y agenda una llamada de consulta gratuita antes de pagar.",faq6q:"¿Puedo comprar desde el extranjero y cerrar a distancia?",faq6a:"Sí. Visitas por video en vivo, guía de financiamiento para extranjeros y cierres totalmente remotos te permiten comprar desde tu país — con cada paso explicado en inglés, español o hebreo.",contactPageTitle:"Hablemos",contactPageSub:"WhatsApp, teléfono, correo o Instagram — en inglés, español o hebreo. ¿Te mudas? Tu primera llamada de consulta sobre los paquetes es gratuita.",ccWa:"Respuesta más rápida — en tu idioma.",ccCallB:"Llamar",ccCall:"Teléfono comercial, Macken Realty.",ccEmail:"Para documentos y preguntas largas.",ccIg:"Propiedades, tours y vida en Florida, a diario.",ccAreas:"Atendiendo Sunny Isles Beach · Aventura · Brickell · Fort Lauderdale · Hollywood · Dania Beach · West Park — English · Español · עברית",ccPkgBtn:"Consulta de relocalización gratuita →",navAbout:"Sobre mí",navServices:"Servicios",navAreas:"Zonas",navProcess:"Proceso",navPackages:"Paquetes de Relocalización",navContact:"Contacto",navCta:"WhatsApp",
+  navSearch:"Buscar Casas",navFeatured:"Casas Destacadas",heroSearch:"Buscar casas",svcSearchText:"Explora casas en vivo en venta en el sur de la Florida, zona por zona.",svcSearchLink:"Buscar ahora →",
+  srchEyebrow:"Búsqueda de Casas",srchTitle:"Buscar Casas en el <em>Sur de la Florida</em>",
+  srchSub:"Busca cada propiedad en vivo del MLS en el sur de la Florida — en venta y en alquiler — con el MLS de Natalia (Beaches MLS y MIAMI MLS). ¿Encontraste una casa que te gusta? Escríbele a Natalia y ella organizará tu visita privada.",
+  srchLiveStrip:"Búsqueda en vivo del MLS — actualizada durante todo el día. Propiedades proporcionadas por Beaches MLS y MIAMI MLS.",
+  idxDisclaimer:"Los datos relativos a bienes raíces en venta en este sitio web provienen en parte de los programas Internet Data Exchange de Beaches MLS y MIAMI MLS. La información se proporciona para uso personal y no comercial de los consumidores y no puede utilizarse para ningún fin distinto de identificar posibles propiedades para compra o alquiler. Los datos se consideran confiables pero no garantizados.",
+  idxPanelTitle:"Busca cada propiedad en vivo del MLS en el <em>sur de la Florida</em>",idxPanelText:"La búsqueda en vivo del MLS se abre en el portal oficial del MLS, donde puedes explorar y filtrar cada casa en venta y en alquiler en todo el sur de la Florida — actualizada durante todo el día.",idxPanelBtn:"Abrir la búsqueda completa del MLS →",
+  popularTitle:"Búsquedas <em>populares</em>",popularText:"Usa la búsqueda en vivo del MLS de arriba para explorar cualquiera de estas zonas — o conoce primero cada vecindario.",popularAll:"Todas las zonas →",
+  intentBuyT:"Comprar",intentBuy:"Ver casas en venta en el sur de la Florida, zona por zona.",intentBuyBtn:"Ver zonas ↓",
+  intentRentT:"Alquilar",intentRent:"Encuentra un alquiler — escríbele a Natalia por la lista de alquileres de hoy.",intentRentBtn:"Preguntar por alquileres →",
+  intentSellT:"Vender",intentSell:"¿Cuánto vale tu casa? Obtén una valoración gratuita y sin compromiso de Natalia.",intentSellBtn:"Valoración gratuita →",
+  srchAreasTitle:"Buscar por <em>zona</em>",btnForSale:"En venta",btnForRent:"En alquiler",
+  srchNote:"Las propiedades mostradas en los sitios de búsqueda son proporcionadas por Beaches MLS y MIAMI MLS a través de sus portales públicos. Natalia Parra, Macken Realty, puede mostrarte cualquiera de estas casas — escríbele antes de agendar una visita en otro lugar.",
+  srchCtaTitle:"¿Quieres recibir las propiedades nuevas <em>primero?</em>",
+  srchCtaText:"Cuéntale a Natalia tu zona, presupuesto y habitaciones, y ella te enviará casas que coincidan en cuanto salgan al mercado.",
+  srchCtaBtn:"Empezar por WhatsApp",
+  fhEyebrow:"Colección Curada",fhTitle:"Casas Destacadas <em>en Venta</em>",
+  fhSub:"Diez casas unifamiliares seleccionadas a mano, de $800K a $3M, activas en el MLS ahora — elegidas por Natalia. Precios y disponibilidad verificados el 30 de diciembre de 2026.",
+  fhLiveBtn:"Ver todas las propiedades → Búsqueda MLS en vivo",
+  fhActive:"Activa · En venta",fhAsk:"Preguntar a Natalia por esta casa",fhTour:"Reservar una visita",
+  fhNote:"La información de las propiedades es cortesía de Beaches MLS / MIAMI MLS a través de portales públicos; cada casa está listada por su correduría listadora. Natalia Parra, Macken Realty, puede representarte como agente del comprador en cualquiera de estas casas sin costo para ti. La disponibilidad puede cambiar — escríbele a Natalia para confirmar antes de planear una visita.",
+  fhD1:"Totalmente renovada en 2026 en Coral Ridge Country Club Estates — piscina de agua salada, lote esquinero amplio y acabados traídos de España.",
+  fhD2:"Vida frente al agua en Las Olas Isles, con muelle privado de 65 pies, sin puentes fijos y balcones sobre el agua.",
+  fhD3:"Residencia frente al agua en The Courtyards at The Point — elevador privado, pisos de piedra de Jerusalén y un patio para ver pasar los yates.",
+  fhD4:"Casa con piscina de dos pisos en la exclusiva Country Club Estates, junto al campo de golf de Turnberry, con techos de 22 pies de altura.",
+  fhD5:"Espacios abiertos y luminosos en Aventura Lakes, con seguridad 24/7 — techos altos, muebles empotrados y una suite principal enorme.",
+  fhD6:"Casa con piscina frente al agua en Aventura Lakes Fase II, con vistas tranquilas a la reserva y al agua, y un estudio junto a la suite principal.",
+  fhD7:"Exquisitamente renovada en Aventura Lakes — escalera de vidrio, ventanales de impacto y tres habitaciones con baño privado.",
+  fhD8:"Residencia moderna con piscina, lista para mudarse, en Aventura Lakes — pisos de roble blanco y mármol, escalera de vidrio y una suite principal amplia.",
+  fhD9:"Residencia de cinco habitaciones en Lauder Gate Isles, con espacios generosos para recibir, oficina en casa y una cocina abierta a las áreas sociales.",
+  fhD10:"Residencia bellamente decorada en Victoria Park — cocina abierta, estudio versátil y una suite principal privada en el piso superior.",
+  heroEyebrow:"Natalia Parra · Realtor y administradora certificada",
+  heroTitle:"Florida, <em>hermosamente</em> encontrada.",
+  heroText:"Una forma tranquila y personal de comprar y vender en el sur de Florida: guía clara, consejos honestos y cada conversación en tu idioma.",
+  heroCta1:"WhatsApp a Natalia",heroCta2:"Ver residencia destacada",heroMeta:"Sunny Isles · Aventura · Brickell",
+  aboutEyebrow:"Conoce a Natalia",aboutTitle:"Guía personal, <em>desde la primera visita</em> hasta el cierre.",
+  aboutText1:"Comprar o vender una casa es algo personal. Natalia Parra ayuda a sus clientes en Florida a avanzar con confianza: escuchando primero, explicando cada paso con claridad y negociando con tus objetivos en el centro.",
+  aboutText2:"Ya sea que te mudes, inviertas o busques tu primer hogar en Florida, siempre sabrás qué sigue — en inglés, español o hebreo.",
+  pillar1t:"Trilingüe",pillar1:"English · Español · עברית",pillar2t:"Personal",pillar2:"Un solo contacto, de principio a fin",pillar3t:"Claro",pillar3:"Consejos honestos en cada paso",
+  svcEyebrow:"Servicios",svcTitle:"Cómo puedo <em>ayudarte</em>",
+  svcLead:"Tres formas de trabajar juntos, cada una adaptada a tu tiempo, tu presupuesto y la vida que estás construyendo en Florida.",
+  svc1t:"Comprar",svc1:"Búsquedas personalizadas, visitas privadas y opiniones honestas sobre cada casa, para que elijas con el corazón y la cabeza.",svcLink:"Preguntar por comprar →",
+  svc2t:"Vender",svc2:"Estrategia de precio, presentación y marketing que muestra tu casa en su mejor versión y atrae a los compradores adecuados.",svcLink2:"Preguntar por vender →",
+  svc3t:"Mudanza e inversión",svc3:"¿Te mudas a Florida desde otro estado o país? Guía de vecindarios, visitas virtuales y un plan a tu medida.",svcLink3:"Planifica tu mudanza →",
+  areasEyebrow:"Sur de Florida",areasTitle:"Encuentra tu <em>rincón</em> de Florida",
+  areasLead:"Desde torres frente a la bahía hasta calles tranquilas arboladas, cada vecindario se vive diferente. Cuéntale a Natalia cómo quieres vivir y te guiará a las calles correctas.",
+  hood1:"Vistas a la bahía, energía y un skyline que nunca duerme.",hood2:"Torres frente al océano y calma estilo resort.",
+  hood3:"Canales, calles verdes y comodidad diaria.",
+  procEyebrow:"El proceso",procTitle:"Simple, claro, <em>paso a paso</em>",
+  step1t:"Conversación",step1:"Una primera llamada o mensaje relajado: tus objetivos, tiempos y preguntas, en tu idioma.",
+  step2t:"Estrategia",step2:"Un plan a tu medida: zonas, presupuesto, preparación financiera y qué esperar en cada etapa.",
+  step3t:"Visitas y ofertas",step3:"Visitas privadas o virtuales, opiniones honestas y ofertas negociadas en tu interés.",
+  step4t:"Cierre y más allá",step4:"Inspecciones, documentos y llaves, con Natalia a tu lado hasta el final, y después.",
+  langEyebrow:"En tu idioma",langTitle:"Saluda, <em>a tu manera</em>",
+  faqEyebrow:"Preguntas",faqTitle:"Antes de <em>preguntar</em>",
+  faq1q:"Me mudo a Florida desde el extranjero. ¿Puedes ayudarme a distancia?",
+  faq1a:"Sí. Visitas virtuales, videollamadas y guía paso a paso en inglés, español o hebreo hacen posible buscar, ofertar y cerrar desde donde estés.",
+  faq2q:"¿Cómo empezamos?",faq2a:"Envía un mensaje a Natalia en Instagram: @natalia_realtorflorida. Cuéntale qué buscas y te responderá personalmente para coordinar una primera conversación.",
+  faq3q:"¿Trabajas con compradores primerizos?",faq3a:"Por supuesto. La primera compra trae muchas preguntas — financiamiento, inspecciones, costos de cierre — y cada una recibe una respuesta clara y paciente.",
+  faq4q:"¿Qué debo hacer antes de vender mi casa?",faq4a:"Empieza con una conversación sobre precio y presentación. Pequeñas mejoras y la estrategia de lanzamiento correcta suelen marcar una gran diferencia.",
+  chip1:"Valoraciones CMA",chip2:"Administración certificada de propiedades",chip3:"Inversionistas",chip4:"Bienes raíces internacionales",chip5:"Construcción nueva",chip6:"Alquileres",
+  featEyebrow:"Residencia destacada · Penthouse Sands Point · En alquiler",featTitle:"Penthouse Sands Point, <em>Sunny Isles</em> frente al océano",
+  featText:"Un penthouse donde el lujo, la privacidad y las vistas impresionantes se unen: acceso directo a la playa y vistas panorámicas al océano y al Intracoastal.",
+  specBed:"Habitaciones",specBath:"Baños",specSqft:"Pies cuadrados",specRent:"Por mes · En alquiler",
+  feat1:"Acceso directo a la playa",feat2:"Vistas panorámicas al océano e Intracoastal",feat3:"Cancha de tenis privada",feat4:"Sauna húmeda y jacuzzi",feat5:"Cocina de diseño, gabinetes a medida",feat6:"Vestidor estilo boutique",
+  featCta:"Solicitar visita privada",
+  capBalcony:"Balcón y vista al océano",capLiving:"Sala de estar",capKitchen:"Cocina de diseño",capDining:"Cocina y comedor",capBedroom:"Habitación principal",capBathroom:"Baño de mármol y jacuzzi",capSauna:"Sauna húmeda",
+  galleryNote:"Toca cualquier foto para verla en tamaño completo",perMonth:"/ mes",
+  leasedEyebrow:"Alquilado recientemente",leasedTitle:"Hogares entregados, <em>clientes instalados</em>",
+  lease1t:"Casa del lago",lease1:"3 hab. · 2 baños · Piscina y patio amplio, con vistas al lago.",
+  lease2t:"Casa frente al lago",lease2:"4 hab. · 2 baños · Diseño sofisticado con acceso directo al lago.",
+  lease3t:"Townhouse nuevo",lease3:"4 hab. · 2.5 baños · Townhouse de nueva construcción en un entorno tranquilo.",
+  contactEyebrow:"Comienza",contactTitle:"Tu hogar en Florida<br><em style=\"color:var(--gold2)\">te está esperando.</em>",
+  contactText:"Escríbele a Natalia por WhatsApp, en inglés, español o hebreo, y cuéntale cómo es el hogar que imaginas.",
+  contactCta:"WhatsApp a Natalia",callBtn:"Llamar 305-481-7313",copyBtn:"Copiar usuario",waFloat:"WhatsApp",footTag:"Bienes Raíces en Florida",footNote:"Igualdad de Oportunidad de Vivienda",
+  pkgEyebrow:"Paquetes de Relocalización",pkgTitle:"Paquetes de <em>Relocalización</em>",
+  pkgLead:"¿Te mudas al sur de la Florida? Elige el nivel de apoyo que necesitas — Natalia te guía personalmente, del contrato a las llaves.",
+  pkgBannerText:"Antes de pagar, agenda una llamada de consulta gratuita con Natalia — ella te explica cada paquete y te ayuda a elegir.",
+  pkgBannerBtn:"Agendar llamada gratuita",pkgPopular:"El más popular",pkgReserve:"Reservar",
+  pkg1t:"Explora el Sur de la Florida",pkg1Price:"GRATIS",
+  pkg1f1:"Consulta por video de 45 minutos (inglés / español / hebreo)",
+  pkg1f2:"Guía personalizada de vecindarios — Sunny Isles vs Aventura vs Brickell vs Fort Lauderdale",
+  pkg1f3:"Desglose de números reales (precios, HOA, seguro, impuestos)",
+  pkg1f4:"Hoja de ruta para comprar / rentar / invertir",
+  pkg2t:"Tour de Relocalización",pkg2Price:"$495",
+  pkg2f1:"2 días completos de tours privados guiados con Natalia (10–12 casas / rentas preseleccionadas)",
+  pkg2f2:"Orientación de vecindarios y estilo de vida",
+  pkg2f3:"Paquete de bienvenida + guía para comprar en Florida",
+  pkg2f4:"Sesión de esenciales de Florida (impuestos, Homestead, seguro, reglas de HOA, costos de cierre)",
+  pkg2f5:"100% acreditado al cierre cuando compras con Natalia",
+  pkg2f6:"El cliente organiza su propio viaje / hotel",
+  pkg3t:"Relocalización Signature",pkg3Price:"$1,450",
+  pkg3f1:"Todo lo del Tour de Relocalización + un tercer día de tour y búsqueda de renta con negociación del contrato",
+  pkg3f2:"Coordinación de prestamista / abogado / CPA / compañía de título / seguro / mudanza (incl. préstamos para extranjeros)",
+  pkg3f3:"Instalación al llegar (servicios públicos, internet, registro en la HOA, orientación para licencia de conducir y banca)",
+  pkg3f4:"Orientación escolar",
+  pkg3f5:"90 días de apoyo por WhatsApp después de la mudanza",
+  pkg3f6:"$1,000 acreditados al cierre",
+  pkg4t:"Comprador Internacional — Cierre Remoto",pkg4Price:"$0 por adelantado",
+  pkg4f1:"Tours por video en vivo de las propiedades finalistas",
+  pkg4f2:"Financiamiento para extranjeros y presentación de opciones de LLC",
+  pkg4f3:"Revisión completa de costos mensuales en USD",
+  pkg4f4:"Cierre remoto — firma desde tu país",
+  pkg4f5:"Se paga solo con la comisión estándar al cierre",
+  pkgHowTitle:"Cómo funciona",
+  pkgStep1:"Agenda tu llamada de consulta gratuita",
+  pkgStep2:"Elige un paquete y firma con Natalia",
+  pkgStep3:"Paga la tarifa del paquete por adelantado — Zelle o transferencia ACH (detalles al firmar)",
+  pkgStep4:"Natalia comienza tu plan de relocalización",
+  pkgNote:"Las tarifas de los paquetes son independientes de la comisión inmobiliaria; los costos de terceros los paga directamente el cliente."
+},
+he:{
+  brandSub:"נדל״ן בפלורידה",navHome:"בית",navListing:"נכס מומלץ",navFaq:"שאלות נפוצות",homeMeetText:"מתווכת ומנהלת נכסים מוסמכת ב-Macken Realty — ניסיון ביוקרה, עצות כנות ואיש קשר אחד מההתחלה ועד הסוף, באנגלית, ספרדית ועברית.",homeMeetBtn:"הכירו את נטליה ←",homeExplore:"לשירותים ←",homeListingBtn:"לצפייה בנכס ←",homePkgBanner:"עוברים לדרום פלורידה? גלו את חבילות הרילוקיישן של נטליה — מתחילים בשיחת ייעוץ חינם.",homePkgBtn:"לחבילות",homeAreasText:"Brickell · Sunny Isles Beach · Aventura · Fort Lauderdale · Hollywood · Dania Beach · West Park",homeAreasBtn:"לאזורים ←",aboutPageTitle:"אודות <em>נטליה</em>",aboutPageSub:"מתווכת ומנהלת נכסים מוסמכת ב-Macken Realty — Sunny Isles Beach, Aventura ו-Brickell.",aboutAreasTitle:"אזורים <em>בשירות</em>",aboutAreasText:"Sunny Isles Beach · Aventura · Brickell · Fort Lauderdale · Hollywood · Dania Beach · West Park — עם קשרים בינלאומיים בקולומביה, ישראל וסנטה תרזה, קוסטה ריקה.",svcPageTitle:"שירותים, <em>מותאמים לכם</em>",extrasEyebrow:"שירותים נוספים",extrasTitle:"כל השאר, <em>מכוסה</em>",extra1:"תמונה ברורה ומבוססת נתונים של שווי הבית שלכם היום.",extra2:"ניהול נכסים מוסמך ומעשי לבעלים קרובים ורחוקים.",extra3:"הדרכה מבוססת מספרים על השכרות, שיפוצים והשקעות לטווח ארוך.",extra4:"קנייה מחו״ל עם סיורים וירטואליים וסגירות מרחוק.",extra5:"גישה מוקדמת ועצות כנות על פרויקטים חדשים.",extra6:"בתים ודירות להשכרה, מותאמים לאורח החיים שלכם.",extraAsk:"שאלו את נטליה ←",svcPkgBanner:"עוברים לפלורידה? ראו את חבילות הרילוקיישן — קודם ייעוץ חינם, ואז תוכנית מותאמת.",listingPageTitle:"פנטהאוז <em>Sands Point</em>",listingPageSub:"Sunny Isles Beach על האוקיינוס · 3 חדרים / 2 חדרי רחצה / 1,820 רגל רבועה · $9,500 לחודש.",areaAsk:"שאלו על אזור זה ←",areaFL:"בירת השייט — תעלות, בתים על המים והבוטיקים והמסעדות של Las Olas Boulevard.",areaHW:"עיירת חוף קלאסית עם ה-Broadwalk המפורסם, מוזיקה חיה וקצב משפחתי רגוע.",areaDB:"שקטה ומזמינה, דקות משדה התעופה, המרינה וחופים חוליים רחבים.",areaWP:"ערך וצמיחה ליד Hollywood — שכונה בצמיחה לקונים ומשקיעים.",procPageSub:"מהשיחה הראשונה ועד המפתחות ביד — וגם אחר כך.",procCtaTitle:"מוכנים <em>לצעד הראשון?</em>",procCtaText:"הכל מתחיל בשיחה רגועה — בלי לחץ, בשפה שלכם.",faqPageSub:"תשובות מהירות — ונטליה נמצאת במרחק הודעת וואטסאפ לכל השאר.",faq5q:"האם יש חבילות רילוקיישן?",faq5a:"כן — מייעוץ Explore חינם ועד רילוקיישן Signature מלא. ראו את האפשרויות ב",faq5link:"עמוד חבילות הרילוקיישן",faq5b:", וקבעו שיחת ייעוץ חינם לפני כל תשלום.",faq6q:"אפשר לקנות מחו״ל ולסגור מרחוק?",faq6a:"כן. סיורי וידאו בשידור חי, הדרכה למימון לזרים וסגירות מרחוק מלאות מאפשרים לקנות מהמדינה שלכם — עם כל שלב מוסבר באנגלית, ספרדית או עברית.",contactPageTitle:"בואו <em>נדבר</em>",contactPageSub:"וואטסאפ, טלפון, אימייל או אינסטגרם — באנגלית, ספרדית או עברית. עוברים דירה? שיחת הייעוץ הראשונה על החבילות היא חינם.",ccWa:"המענה המהיר ביותר — בשפה שלכם.",ccCallB:"טלפון",ccCall:"טלפון עסקי, Macken Realty.",ccEmail:"למסמכים ושאלות ארוכות.",ccIg:"נכסים, סיורים וחיי פלורידה, מדי יום.",ccAreas:"משרתת את Sunny Isles Beach · Aventura · Brickell · Fort Lauderdale · Hollywood · Dania Beach · West Park — English · Español · עברית",ccPkgBtn:"ייעוץ רילוקיישן חינם ←",navAbout:"אודות",navServices:"שירותים",navAreas:"אזורים",navProcess:"התהליך",navPackages:"חבילות רילוקיישן",navContact:"צור קשר",navCta:"וואטסאפ",
+  navSearch:"חיפוש בתים",navFeatured:"בתים נבחרים",heroSearch:"חיפוש בתים",svcSearchText:"עיינו בבתים חיים למכירה ברחבי דרום פלורידה, אזור אחר אזור.",svcSearchLink:"חפשו עכשיו ←",
+  srchEyebrow:"חיפוש בתים",srchTitle:"חיפוש בתים <em>בדרום פלורידה</em>",
+  srchSub:"חפשו כל נכס חי ב-MLS בדרום פלורידה — למכירה ולהשכרה — באמצעות ה-MLS של נטליה (Beaches MLS ו-MIAMI MLS). מצאתם בית שאהבתם? שלחו לנטליה הודעה והיא תתאם לכם סיור פרטי.",
+  srchLiveStrip:"חיפוש MLS חי — מתעדכן לאורך כל היום. הנכסים מסופקים על ידי Beaches MLS ו-MIAMI MLS.",
+  idxDisclaimer:"הנתונים הנוגעים לנדל״ן למכירה באתר זה מגיעים בחלקם מתוכניות Internet Data Exchange של Beaches MLS ו-MIAMI MLS. המידע מסופק לשימוש אישי ולא מסחרי של הצרכנים ואין להשתמש בו לכל מטרה אחרת מלבד זיהוי נכסים פוטנציאליים לרכישה או להשכרה. הנתונים נחשבים אמינים אך אינם מובטחים.",
+  idxPanelTitle:"חפשו כל נכס חי ב-MLS <em>בדרום פלורידה</em>",idxPanelText:"חיפוש ה-MLS החי נפתח בפורטל ה-MLS הרשמי, שם תוכלו לעיין ולסנן כל בית למכירה ולהשכרה ברחבי דרום פלורידה — מתעדכן לאורך כל היום.",idxPanelBtn:"פתחו את חיפוש ה-MLS המלא ←",
+  popularTitle:"חיפושים <em>פופולריים</em>",popularText:"השתמשו בחיפוש ה-MLS החי למעלה כדי לחקור כל אחד מהאזורים האלה — או למדו קודם על כל שכונה.",popularAll:"כל האזורים ←",
+  intentBuyT:"קנייה",intentBuy:"ראו בתים למכירה ברחבי דרום פלורידה, אזור אחר אזור.",intentBuyBtn:"לאזורים ↓",
+  intentRentT:"השכרה",intentRent:"מצאו דירה להשכרה — שלחו לנטליה הודעה לרשימת ההשכרות של היום.",intentRentBtn:"שאלו על השכרות ←",
+  intentSellT:"מכירה",intentSell:"כמה שווה הבית שלכם? קבלו הערכת שווי חינם וללא לחץ מנטליה.",intentSellBtn:"הערכת שווי חינם ←",
+  srchAreasTitle:"חיפוש לפי <em>אזור</em>",btnForSale:"למכירה",btnForRent:"להשכרה",
+  srchNote:"הנכסים המוצגים באתרי החיפוש מסופקים על ידי Beaches MLS ו-MIAMI MLS דרך הפורטלים הציבוריים שלהם. נטליה פארה, Macken Realty, יכולה להראות לכם כל אחד מהבתים האלה — שלחו לה הודעה לפני שאתם קובעים סיור במקום אחר.",
+  srchCtaTitle:"רוצים לקבל נכסים חדשים <em>לפני כולם?</em>",
+  srchCtaText:"ספרו לנטליה את האזור, התקציב ומספר החדרים, והיא תשלח לכם בתים מתאימים ברגע שהם יוצאים לשוק.",
+  srchCtaBtn:"התחילו בוואטסאפ",
+  fhEyebrow:"אוסף נבחר",fhTitle:"בתים נבחרים <em>למכירה</em>",
+  fhSub:"עשרה בתים פרטיים שנבחרו בקפידה, $800K–$3M, פעילים עכשיו ב-MLS — נבחרו על ידי נטליה. המחירים והזמינות אומתו ב-30 בדצמבר 2026.",
+  fhLiveBtn:"לכל הנכסים ← חיפוש MLS חי",
+  fhActive:"פעיל · למכירה",fhAsk:"שאלו את נטליה על הבית הזה",fhTour:"קבעו סיור",
+  fhNote:"פרטי הנכסים באדיבות Beaches MLS / MIAMI MLS דרך פורטלים ציבוריים; כל בית רשום על ידי משרד התיווך הרושם שלו. נטליה פארה, Macken Realty, יכולה לייצג אתכם כסוכנת הקונה בכל אחד מהבתים האלה ללא עלות מצדכם. הזמינות עשויה להשתנות — שלחו לנטליה הודעה לאישור לפני תכנון ביקור.",
+  fhD1:"שופץ לחלוטין ב-2026 ב-Coral Ridge Country Club Estates — בריכת מי מלח, מגרש פינתי גדול וגימורים שיובאו מספרד.",
+  fhD2:"מגורים על המים ב-Las Olas Isles עם רציף פרטי של 65 רגל, ללא גשרים קבועים ומרפסות מעל המים.",
+  fhD3:"בית על המים ב-The Courtyards at The Point — מעלית פרטית, רצפות אבן ירושלמית ופטיו לצפייה ביאכטות החולפות.",
+  fhD4:"בית בריכה דו-קומתי נדיר ב-Country Club Estates הסגורה, לאורך מגרש הגולף Turnberry, עם תקרות בגובה 22 רגל.",
+  fhD5:"מגורים פתוחים ומוארים ב-Aventura Lakes עם אבטחה 24/7 — תקרות גבוהות, נגרות בנויה וסוויטת הורים ענקית.",
+  fhD6:"בית בריכה על המים ב-Aventura Lakes Phase II, עם נוף שקט לשמורה ולמים וחדר עבודה לצד סוויטת ההורים.",
+  fhD7:"שופץ בטעם רב ב-Aventura Lakes — גרם מדרגות מזכוכית, זכוכית עמידה בפני פגיעות ושלושה חדרי שינה עם חדר רחצה צמוד.",
+  fhD8:"בית בריכה מודרני מוכן למגורים ב-Aventura Lakes — רצפות אלון לבן ושיש, גרם מדרגות מזכוכית וסוויטת הורים מרווחת.",
+  fhD9:"בית עם חמישה חדרי שינה ב-Lauder Gate Isles, עם חללי אירוח נדיבים, משרד ביתי ומטבח שנפתח לאזורי המגורים.",
+  fhD10:"בית מעוצב להפליא ב-Victoria Park — מטבח פתוח, חדר עבודה גמיש וסוויטת הורים פרטית בקומה העליונה.",
+  heroEyebrow:"נטליה פארה · מתווכת ומנהלת נכסים מוסמכת",
+  heroTitle:"פלורידה, <em>בצורה יפהפייה.</em>",
+  heroText:"גישה רגועה ואישית לקנייה ומכירה בדרום פלורידה — הדרכה ברורה, עצות כנות, וכל שיחה בשפה שלכם.",
+  heroCta1:"וואטסאפ לנטליה",heroCta2:"צפו בדירה המומלצת",heroMeta:"Sunny Isles · Aventura · Brickell",
+  aboutEyebrow:"הכירו את נטליה",aboutTitle:"ליווי אישי, <em>מהסיור הראשון</em> ועד יום הסגירה.",
+  aboutText1:"קנייה או מכירה של בית היא עניין אישי. נטליה פארה מלווה לקוחות בפלורידה בביטחון — מקשיבה קודם, מסבירה כל שלב בשפה פשוטה, ומנהלת משא ומתן עם המטרות שלכם במרכז.",
+  aboutText2:"בין אם אתם עוברים דירה, משקיעים, או מחפשים את הבית הראשון שלכם בפלורידה, תמיד תדעו מה הצעד הבא — באנגלית, ספרדית או עברית.",
+  pillar1t:"שלוש שפות",pillar1:"English · Español · עברית",pillar2t:"אישי",pillar2:"איש קשר אחד, מההתחלה ועד הסוף",pillar3t:"ברור",pillar3:"עצות כנות בכל שלב",
+  svcEyebrow:"שירותים",svcTitle:"איך אוכל <em>לעזור לכם</em>",
+  svcLead:"שלוש דרכים לעבוד יחד — כל אחת מותאמת ללוח הזמנים, לתקציב ולחיים שאתם בונים בפלורידה.",
+  svc1t:"קנייה",svc1:"חיפושים מותאמים אישית, סיורים פרטיים וחוות דעת כנה על כל בית — כדי שתבחרו בלב ובראש.",svcLink:"שאלו על קנייה ←",
+  svc2t:"מכירה",svc2:"אסטרטגיית מחיר, הצגה ושיווק שמציגים את הבית במיטבו ומביאים את הקונים הנכונים.",svcLink2:"שאלו על מכירה ←",
+  svc3t:"מעבר והשקעה",svc3:"עוברים לפלורידה ממדינה או מארץ אחרת? הדרכה על שכונות, סיורים וירטואליים ותוכנית שמתאימה להגעה שלכם.",svcLink3:"תכננו את המעבר ←",
+  areasEyebrow:"דרום פלורידה",areasTitle:"מצאו את <em>הפינה שלכם</em> בפלורידה",
+  areasLead:"ממגדלים על המפרץ ועד רחובות שקטים ומוצלים, כל שכונה חיה אחרת. ספרו לנטליה איך אתם רוצים לחיות — והיא תכוון אתכם לרחובות הנכונים.",
+  hood1:"נוף למפרץ, אנרגיה וקו רקיע שלא נרדם.",hood2:"מגדלים על האוקיינוס ושקט בסגנון ריזורט.",
+  hood3:"תעלות, רחובות ירוקים ונוחות יומיומית.",
+  procEyebrow:"התהליך",procTitle:"פשוט, ברור, <em>צעד אחר צעד</em>",
+  step1t:"שיחה",step1:"שיחה או הודעה ראשונה ורגועה — המטרות, לוח הזמנים והשאלות שלכם, בשפה שלכם.",
+  step2t:"אסטרטגיה",step2:"תוכנית מותאמת: אזורים, תקציב, מוכנות למימון ומה לצפות בכל שלב.",
+  step3t:"סיורים והצעות",step3:"סיורים פרטיים או וירטואליים, חוות דעת כנה והצעות שמנוהלות לטובתכם.",
+  step4t:"סגירה ומעבר",step4:"בדיקות, ניירת ומפתחות — עם נטליה לצידכם עד הסוף, וגם אחריו.",
+  langEyebrow:"בשפה שלכם",langTitle:"אמרו שלום, <em>בדרך שלכם</em>",
+  faqEyebrow:"שאלות",faqTitle:"לפני <em>שתשאלו</em>",
+  faq1q:"אני עובר לפלורידה מחו״ל. אפשר לעזור מרחוק?",
+  faq1a:"כן. סיורים וירטואליים, שיחות וידאו והדרכה צעד אחר צעד באנגלית, ספרדית או עברית מאפשרים לחפש, להציע ולסגור מכל מקום.",
+  faq2q:"איך מתחילים?",faq2a:"שלחו לנטליה הודעה באינסטגרם: @natalia_realtorflorida. ספרו לה מה אתם מחפשים, והיא תענה אישית לתיאום שיחה ראשונה.",
+  faq3q:"את עובדת עם קונים בפעם הראשונה?",faq3a:"בהחלט. לקנייה ראשונה יש שאלות רבות — מימון, בדיקות, עלויות סגירה — ולכל אחת תשובה ברורה וסבלנית.",
+  faq4q:"מה כדאי לעשות לפני מכירת הבית?",faq4a:"התחילו בשיחה על מחיר והצגה. שיפורים קטנים ואסטרטגיית השקה נכונה עושים לרוב הבדל משמעותי בתוצאה.",
+  chip1:"הערכות שווי CMA",chip2:"ניהול נכסים מוסמך",chip3:"משקיעים",chip4:"נדל״ן בינלאומי",chip5:"בנייה חדשה",chip6:"השכרות",
+  featEyebrow:"דירה מומלצת · פנטהאוז Sands Point · להשכרה",featTitle:"פנטהאוז Sands Point, <em>Sunny Isles</em> על האוקיינוס",
+  featText:"דירת פנטהאוז שבה יוקרה, פרטיות ונופים עוצרי נשימה נפגשים — גישה ישירה לחוף ונוף פנורמי לאוקיינוס ולאינטרקוסטל.",
+  specBed:"חדרי שינה",specBath:"חדרי רחצה",specSqft:"רגל רבועה",specRent:"לחודש · להשכרה",
+  feat1:"גישה ישירה לחוף",feat2:"נוף פנורמי לאוקיינוס ולאינטרקוסטל",feat3:"מגרש טניס פרטי",feat4:"סאונה רטובה וג׳קוזי",feat5:"מטבח מעוצב, ארונות בהתאמה אישית",feat6:"חדר ארונות בסגנון בוטיק",
+  featCta:"בקשו סיור פרטי",
+  capBalcony:"מרפסת ונוף לאוקיינוס",capLiving:"סלון",capKitchen:"מטבח מעוצב",capDining:"מטבח ופינת אוכל",capBedroom:"חדר שינה ראשי",capBathroom:"חדר רחצה משיש וג׳קוזי",capSauna:"סאונה רטובה",
+  galleryNote:"הקישו על תמונה כדי לצפות בה בגודל מלא",perMonth:"/ חודש",
+  leasedEyebrow:"הושכר לאחרונה",leasedTitle:"בתים שנמסרו, <em>לקוחות שהתמקמו</em>",
+  lease1t:"בית על האגם",lease1:"3 חדרים · 2 חדרי רחצה · בריכה וחצר גדולה, עם נוף לאגם.",
+  lease2t:"בית על שפת האגם",lease2:"4 חדרים · 2 חדרי רחצה · עיצוב מתוחכם עם גישה ישירה לאגם.",
+  lease3t:"טאונהאוס חדש",lease3:"4 חדרים · 2.5 חדרי רחצה · טאונהאוס בבנייה חדשה בסביבה שלווה.",
+  contactEyebrow:"מתחילים",contactTitle:"הבית שלכם בפלורידה<br><em style=\"color:var(--gold2)\">מחכה לכם.</em>",
+  contactText:"שלחו לנטליה הודעה בוואטסאפ — באנגלית, ספרדית או עברית — וספרו לה איך נראה הבית שאתם מדמיינים.",
+  contactCta:"וואטסאפ לנטליה",callBtn:"חייגו 305-481-7313",copyBtn:"העתקת שם המשתמש",waFloat:"וואטסאפ",footTag:"נדל״ן בפלורידה",footNote:"הזדמנות דיור שווה",
+  pkgEyebrow:"חבילות רילוקיישן",pkgTitle:"חבילות <em>רילוקיישן</em>",
+  pkgLead:"עוברים לדרום פלורידה? בחרו את רמת הליווי שאתם צריכים — נטליה מלווה אתכם אישית, מהחוזה ועד המפתחות.",
+  pkgBannerText:"לפני שאתם משלמים משהו, קבעו שיחת ייעוץ חינם עם נטליה — היא תסביר על כל חבילה ותעזור לכם לבחור.",
+  pkgBannerBtn:"קבעו שיחה חינם",pkgPopular:"הפופולרי ביותר",pkgReserve:"להזמנה",
+  pkg1t:"גלו את דרום פלורידה",pkg1Price:"חינם",
+  pkg1f1:"שיחת ייעוץ בווידאו של 45 דקות (אנגלית / ספרדית / עברית)",
+  pkg1f2:"מדריך שכונות מותאם אישית — Sunny Isles מול Aventura מול Brickell מול Fort Lauderdale",
+  pkg1f3:"פירוט מספרים אמיתי (מחירים, HOA, ביטוח, מיסים)",
+  pkg1f4:"מפת דרכים לקנייה / שכירות / השקעה",
+  pkg2t:"סיור היכרות בדרום פלורידה",pkg2Price:"$495",
+  pkg2f1:"יומיים מלאים של סיורים פרטיים מודרכים עם נטליה (10–12 בתים / דירות להשכרה שנבחרו מראש)",
+  pkg2f2:"היכרות עם השכונות ואורח החיים",
+  pkg2f3:"חבילת קבלת פנים + מדריך קנייה בפלורידה",
+  pkg2f4:"מפגש יסודות פלורידה (מיסים, Homestead, ביטוח, כללי HOA, עלויות סגירה)",
+  pkg2f5:"100% מקוזז בסגירה כאשר קונים עם נטליה",
+  pkg2f6:"הלקוח מארגן בעצמו את הנסיעה / המלון",
+  pkg3t:"רילוקיישן Signature",pkg3Price:"$1,450",
+  pkg3f1:"כל מה שבסיור ההיכרות + יום סיור שלישי וחיפוש דירה להשכרה עם משא ומתן על החוזה",
+  pkg3f2:"תיאום מלווה / עורך דין / רואה חשבון / חברת טייטל / ביטוח / הובלה (כולל הלוואות לזרים)",
+  pkg3f3:"התארגנות בהגעה (שירותים, אינטרנט, רישום ב-HOA, הדרכה לרישיון נהיגה ובנק)",
+  pkg3f4:"הכוונה לבתי ספר",
+  pkg3f5:"90 ימי תמיכה בוואטסאפ לאחר המעבר",
+  pkg3f6:"$1,000 מקוזזים בסגירה",
+  pkg4t:"קונה בינלאומי — סגירה מרחוק",pkg4Price:"$0 מראש",
+  pkg4f1:"סיורי וידאו בשידור חי בנכסים הסופיים",
+  pkg4f2:"היכרות עם מימון לזרים ואפשרויות LLC",
+  pkg4f3:"סקירה מלאה של עלויות חודשיות ב-USD",
+  pkg4f4:"סגירה מרחוק — חותמים מהמדינה שלכם",
+  pkg4f5:"משולם רק באמצעות העמלה הסטנדרטית בסגירה",
+  pkgHowTitle:"איך זה עובד",
+  pkgStep1:"קבעו שיחת ייעוץ חינם",
+  pkgStep2:"בחרו חבילה וחתמו עם נטליה",
+  pkgStep3:"שלמו את תעריף החבילה מראש — Zelle או העברת ACH (הפרטים ניתנים בעת החתימה)",
+  pkgStep4:"נטליה מתחילה את תוכנית הרילוקיישן שלכם",
+  pkgNote:"תעריפי החבילות נפרדים מעמלת הנדל״ן; עלויות צד שלישי משולמות ישירות על ידי הלקוח."
+}};
+
+var originals = {};
+document.querySelectorAll("[data-i18n]").forEach(function(el){ originals[el.getAttribute("data-i18n")] = el.textContent; });
+document.querySelectorAll("[data-i18n-html]").forEach(function(el){ originals[el.getAttribute("data-i18n-html")] = el.innerHTML; });
+
+function setLang(lang){
+  var dict = I18N[lang] || {};
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k = el.getAttribute("data-i18n");
+    el.textContent = dict[k] || originals[k];
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){
+    var k = el.getAttribute("data-i18n-html");
+    el.innerHTML = dict[k] || originals[k];
+  });
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang === "he") ? "rtl" : "ltr";
+  document.querySelectorAll(".lang button").forEach(function(b){
+    b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+  });
+}
+document.querySelectorAll(".lang button").forEach(function(b){
+  b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang")); });
+});
+
+/* marquee */
+var places = ["Brickell","Sunny Isles","Aventura","South Florida","Brickell","Sunny Isles","Aventura","South Florida"];
+var track = document.getElementById("marquee");
+var seq = places.map(function(p){ return "<span>"+p+"</span><i>◆</i>"; }).join("");
+track.innerHTML = seq + seq;
+
+/* header */
+var header = document.getElementById("header");
+function onScroll(){ var past = window.scrollY > window.innerHeight * 0.82; header.classList.toggle("scrolled", past); document.querySelector(".wa-float").classList.toggle("show", past); }
+window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+/* reveal */
+if ("IntersectionObserver" in window) {
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+} else {
+  document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+}
+
+/* copy handle */
+var toast = document.getElementById("toast"), toastTimer;
+function showToast(msg){
+  toast.textContent = msg; toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2600);
+}
+document.getElementById("copyHandle").addEventListener("click", function(){
+  var handle = "@natalia_realtorflorida";
+  function done(){ showToast(handle + " copied"); }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(handle).then(done).catch(function(){ showToast(handle); });
+  } else { showToast(handle); }
+});
+
+/* penthouse lightbox */
+var lbItems = Array.prototype.slice.call(document.querySelectorAll("[data-lightbox]"));
+var lightbox = document.getElementById("lightbox");
+var lbImg = document.getElementById("lbImg");
+var lbCaption = document.getElementById("lbCaption");
+var lbCount = document.getElementById("lbCount");
+var lbIndex = 0, lbReturnFocus = null;
+function lbShow(i){
+  lbIndex = (i + lbItems.length) % lbItems.length;
+  var fig = lbItems[lbIndex], img = fig.querySelector("img");
+  lbImg.src = img.getAttribute("src");
+  lbImg.alt = img.getAttribute("alt") || "";
+  lbCaption.textContent = fig.getAttribute("data-caption") || "";
+  lbCount.textContent = (lbIndex + 1) + " / " + lbItems.length;
+}
+function lbOpen(i, trigger){
+  lbReturnFocus = trigger || null;
+  lbShow(i);
+  lightbox.classList.add("open");
+  document.body.style.overflow = "hidden";
+  document.getElementById("lbClose").focus();
+}
+function lbClose(){
+  lightbox.classList.remove("open");
+  document.body.style.overflow = "";
+  if (lbReturnFocus) lbReturnFocus.focus();
+}
+lbItems.forEach(function(fig, i){
+  fig.addEventListener("click", function(){ lbOpen(i, fig); });
+  fig.addEventListener("keydown", function(e){
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); lbOpen(i, fig); }
+  });
+});
+document.getElementById("lbPrev").addEventListener("click", function(){ lbShow(lbIndex - 1); });
+document.getElementById("lbNext").addEventListener("click", function(){ lbShow(lbIndex + 1); });
+document.getElementById("lbClose").addEventListener("click", lbClose);
+lightbox.addEventListener("click", function(e){ if (e.target === lightbox) lbClose(); });
+document.addEventListener("keydown", function(e){
+  if (!lightbox.classList.contains("open")) return;
+  if (e.key === "Escape") lbClose();
+  if (e.key === "ArrowLeft") lbShow(lbIndex - 1);
+  if (e.key === "ArrowRight") lbShow(lbIndex + 1);
+});
+
+/* multi-page router */
+var ROUTES = ["home","about","services","areas","search","listing","featured","packages","process","faq","contact"];
+var currentRoute = "home";
+function routeFromHash(){
+  var h = location.hash.replace(/^#\/?/, "").split("?")[0];
+  return ROUTES.indexOf(h) >= 0 ? h : "home";
+}
+function applyRoute(){
+  currentRoute = routeFromHash();
+  document.querySelectorAll(".page").forEach(function(p){ p.classList.toggle("active", p.id === "page-" + currentRoute); });
+  document.querySelectorAll("[data-route]").forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-route") === currentRoute); });
+  header.classList.toggle("inner", currentRoute !== "home");
+  var mm = document.getElementById("mobileMenu");
+  mm.classList.remove("open");
+  document.getElementById("burger").setAttribute("aria-expanded","false");
+  window.scrollTo(0,0);
+  onScroll();
+}
+window.addEventListener("hashchange", applyRoute);
+document.getElementById("burger").addEventListener("click", function(){
+  var mm = document.getElementById("mobileMenu");
+  var open = mm.classList.toggle("open");
+  header.classList.add("inner");
+  this.setAttribute("aria-expanded", open ? "true" : "false");
+});
+applyRoute();
+
+/* search page: Buy intent scrolls to the area cards */
+var intentBuyBtn = document.getElementById("intentBuyBtn");
+if (intentBuyBtn) intentBuyBtn.addEventListener("click", function(){
+  var t = document.getElementById("areaSearch");
+  if (t) t.scrollIntoView({behavior:"smooth"});
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
